@@ -1,55 +1,57 @@
 Area,Connects from,Requirements,Region Unlock,,Location,Area,Requirements,Type,Id,Pickup Item,Do not use
-101,Greenview St,"Mini electric lock pick, Lockpick",FALSE,,Autumn,101,,Painting,neighborhood1_6f0ddf40-2107-4325-8124-66ac8a893c99,,FALSE
-102,102 Yard,Glass knife,FALSE,,BeeBee,101,,Painting,neighborhood1_05ac68bb-f87f-45ee-8c02-942119d584b0,,FALSE
-102,Greenview St,Front door key 102,FALSE,,Evening,101,,Painting,,,FALSE
-102 Yard,Greenview St,DIY Simple Lockpick,FALSE,,Love,101,,Painting,neighborhood1_3e0def95-50d2-421c-857c-7c051ff96e99,,FALSE
-102 Yard,Greenview St,Climbing Gloves,FALSE,,Spoons,101,,Painting,neighborhood1_0a528d0a-972c-4954-a10a-4d70eca5e5d2,,FALSE
-103,Greenview St,"Hacking PDA, DIY Simple Lockpick",FALSE,,Sunset,101,,Painting,neighborhood1_36d1c646-9a97-4beb-bdcd-b3a0565fb7f3,,FALSE
-103,Greenview St,"Glass knife, DIY Simple Lockpick",FALSE,,$1900 Sunset,101,,Painting,,,FALSE
-104,104 Backyard,Glass knife,FALSE,,Wave,101,,Painting,neighborhood1_619995da-ee7a-4af6-bede-e1aff8714f38,,FALSE
-104,Greenview St,Mini electric lock pick,FALSE,,Blue Vase in Living Room,101,,Vase,neighborhood1_c56fa8d3-11a2-460b-ba95-704352a2de56,,FALSE
-104,104 Frontyard,Lockpick,FALSE,,Blue Vase in 2nd Floor Hallway,101,,Vase,neighborhood1_58361034-817e-41e2-98ff-5f6e205048dc,,FALSE
-104 Backyard,Greenview St,Lockpick,FALSE,,Blue Vase in Backyard,101,,Vase,neighborhood1_fd961c83-e781-4211-a760-2d55e0a5d9ab,,FALSE
-104 Frontyard,Greenview St,Climbing Gloves,FALSE,,Dark Red Vase,101,,Vase,neighborhood1_0c158869-351b-4390-82ba-d4e252e00c71,,FALSE
-104 Frontyard,104,Lockpick,FALSE,,Globe,101,,Decoration,neighborhood1_f4a2ba59-fe5d-4474-a74a-3193165bf1d2,,FALSE
-105,Greenview St,"Lockpick, DIY Simple Lockpick",FALSE,,Golden Goblet left of Fireplcace,101,,Decoration,neighborhood1_f62c6662-d16d-4643-8ad9-747c09a53bf1,,FALSE
-105,Greenview St,"DIY Simple Lockpick, Climbing Gloves",FALSE,,Golden Goblet right of Fireplace,101,,Decoration,neighborhood1_c82d809f-8715-42d4-8590-04980bffb7e8,,FALSE
-105,105 Backyard,Glass knife,FALSE,,Golden Goblet in Bedroom,101,,Decoration,neighborhood1_0f3c229e-35b2-46a4-9aad-2cf4f401d850,,FALSE
-105 Backyard,Greenview St,Lockpick,FALSE,,Golden Goblet in TV Bedroom,101,,Decoration,neighborhood1_7086e9c3-de21-4129-a6e8-553c23872325,,FALSE
-106,106 Sideroom,Lockpick,FALSE,,Green Vase left of Fireplace,101,,Vase,neighborhood1_a94004c0-d858-4648-9c8d-cd58e8163ee2,,FALSE
-106,Greenview St,Lockpick,FALSE,,Green Vase in TV Bedroom inside Closet,101,,Vase,neighborhood1_f50ee559-8cd0-4844-8834-85af491ebdcf,,FALSE
-106 Backyard,Greenview St,Lockpick,FALSE,,Green Vase in Closet Room 2nd Floor,101,,Vase,neighborhood1_6c83c1d1-6429-45b1-97f0-dce93272ea1b,,FALSE
-106 Sideroom,106 Backyard,,FALSE,,Pendulum,101,,Decoration,neighborhood1_747ee484-9a21-478c-9b23-68a2a4a8c66a,,FALSE
-107,107 Yard,Glass knife,FALSE,,Piggy Bank in Kid's Bedroom,101,,Decoration,neighborhood1_e0e372dd-fee5-4140-85b8-8d18497e9d25,,FALSE
-107,107 Yard,Lockpick,FALSE,,Piggy Bank in TV Bedroom,101,,Decoration,neighborhood1_328f9131-2fc0-44f3-8bb8-985d1216e298,,FALSE
-107,107 Yard,Mini electric lock pick,FALSE,,Vase - tall,101,,Vase,neighborhood1_dcb0b05e-fab9-4e77-836e-086b57938640,,FALSE
-107 Yard,Greenview St,DIY Simple Lockpick,FALSE,,Vase 'Black&White',101,,Vase,neighborhood1_699fe524-0898-4916-a121-81996888cc0d,,FALSE
-107 Yard,Greenview St,Climbing Gloves,FALSE,,Vase 'Black&White' in Kitchen,101,,Vase,neighborhood1_02103fa7-4575-4e0a-8553-4a4758f963d4,,FALSE
-108,108 Backyard,Glass knife,FALSE,,Yellow Vase on 1st Floor,101,,Vase,neighborhood1_0b8917cf-6cad-4679-8c94-a578d5a8ab84,,FALSE
-108,Greenview St,Mini electric lock pick,FALSE,,Yellow Vase on 2nd Floor,101,,Vase,neighborhood1_47e95080-b407-40e5-b350-3f646a7b11eb,,FALSE
-108,Greenview St,Climbing Gloves,FALSE,,Game Fat Max,101,,Software,neighborhood1_6a545849-99d3-472b-add9-b7a89d1d9ecf,,FALSE
-108,Greenview St,Glass knife,FALSE,,Video Game' console in Living Room,101,,Video Game Electronic,neighborhood1_c1358951-975f-40f9-bba2-426c8ec3b9df,,FALSE
-108 Backyard,Greenview St,Lockpick,FALSE,,Video game' console pad in Living Room,101,,Video Game Electronic,neighborhood1_923a06c8-eda1-4764-ba80-68065e53dad0,,FALSE
-108 Backyard,Greenview St,Crowbar,FALSE,,Video game' console pad in TV Bedroom right of console pad,101,,Video Game Electronic,neighborhood1_de222c55-bff6-4bf5-b696-040f5dd9e2a0,,FALSE
-108 Upstairs Living Room,108,Mini electric lock pick,FALSE,,Video game' console pad in TV Bedroom left of console pad,101,,Video Game Electronic,neighborhood1_9017a98e-6517-42f5-b769-cb1308bcb7b5,,FALSE
-109,Greenview St,Crowbar,FALSE,,Camera,101,,Camera,neighborhood1_c6c48f53-ca3f-4aa7-9ef8-f9296d7d989a,,FALSE
-109,Greenview St,DIY Simple Lockpick,FALSE,,Ebricksson,101,,Communication Device,neighborhood1_4acb471a-742a-4da8-a86b-1be5dabcafe7,,FALSE
-109,Greenview St,"DIY Simple Lockpick, Glass knife",FALSE,,Headphones,101,,Audio Device,neighborhood1_ccb2afe4-50d0-41e6-ade5-d220498e01b0,,FALSE
-110,Greenview St,,FALSE,,Headset,101,,Audio Device,neighborhood1_2d4b511a-77e4-46ba-bf0f-32cc000789c6,,FALSE
-111,Greenview St,DIY Simple Lockpick,FALSE,,Huway,101,"Safecracking tools, Hacking tools",Communication Device,neighborhood1_95da5c0c-fbfe-40b3-8399-142d0d926bdd,,FALSE
-112,112 Backyard,DIY Simple Lockpick,FALSE,,Leovon 100 to clear,101,Safecracking tools,Mobile Device,neighborhood1_6e0c1060-7c13-46b1-a573-552687a44e3e,,FALSE
-112,Greenview St,Lockpick,FALSE,,Mouse,101,,Computer Peripheral,neighborhood1_6ea03016-dc8b-4b1e-b8f2-0c9e890c21cd,,FALSE
-112,112 Backyard,Glass knife,FALSE,,Noke in Living Room Dresser,101,,Communication Device,neighborhood1_20b1742a-d266-4e43-b5b6-14df4090ca4b,,FALSE
-112 Backyard,Greenview St,DIY Simple Lockpick,FALSE,,Noke on 2nd Floor inside Dresser,101,,Communication Device,neighborhood1_102a383a-9419-4eff-b0ef-221d9b6687f4,,FALSE
-112 Backyard,Greenview St,Climbing Gloves,FALSE,,Remote,101,,Television Equipment,neighborhood1_338f9015-0669-4bca-a040-ba4f3e3357e7,,FALSE
-113,Greenview St,Mini electric lock pick,FALSE,,SomeSung,101,"Safecracking tools, Hacking tools",Mobile Device,neighborhood1_c076fc48-d4e4-4903-b804-cfd751fcd2d4,,FALSE
-113,Greenview St,Glass knife,FALSE,,TV in Bedroom,101,,Television,neighborhood1_79dbcba2-552e-42c0-afd3-405f34650c77,,FALSE
-113,Greenview St,Front door key 113,FALSE,,TV in Living Room,101,,Television,neighborhood1_c0701594-d1f8-4e4c-a212-a7eca5b71e0d,,FALSE
-113 Backyard,Greenview St,DIY Simple Lockpick,FALSE,,USB Flash,101,,Computer Peripheral,neighborhood1_3c2b1b78-a9a6-4f4c-b7ea-4cb590b677f0,,FALSE
-113 Backyard,Greenview St,Climbing Gloves,FALSE,,Electric Guitar,101,,Musical Instrument,neighborhood1_91fbd676-ef75-4df9-b5eb-5ee223c974c5,,FALSE
-113 Bedroom,113,Lockpick,FALSE,,Old Yomaha Guitar,101,,Musical Instrument,neighborhood1_29998148-52f9-46cc-b817-0522cb03aa99,,FALSE
-113 Bedroom,113 Backyard,,FALSE,,Bracelet,101,"Jewelry tools, Safecracking tools",Accessories,neighborhood1_b362d8a5-0c7f-454c-899e-57c4987bae05,,FALSE
-Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",Accessories,neighborhood1_813dc134-6a91-4f58-8303-4ddda6b6b10b,,FALSE
+101,Greenview St,"Mini electric lock pick, Lockpick",FALSE,,Crowbar,Greenview St,,Toy,neighborhood1_25343685-1bb8-4da6-89ae-e251730de727,Crowbar,FALSE
+102,102 Yard,Glass knife,FALSE,,Flashlight,Greenview St,,Toy,neighborhood1_3774e6ce-3383-4e9a-b534-7c44049bc611,Flashlight,FALSE
+102,Greenview St,Front door key 102,FALSE,,Autumn,101,,Painting,neighborhood1_6f0ddf40-2107-4325-8124-66ac8a893c99,,FALSE
+102 Yard,Greenview St,DIY Simple Lockpick,FALSE,,BeeBee,101,,Painting,neighborhood1_05ac68bb-f87f-45ee-8c02-942119d584b0,,FALSE
+102 Yard,Greenview St,Climbing Gloves,FALSE,,Evening,101,,Painting,,,FALSE
+103,Greenview St,"Hacking PDA, DIY Simple Lockpick",FALSE,,Love,101,,Painting,neighborhood1_3e0def95-50d2-421c-857c-7c051ff96e99,,FALSE
+103,Greenview St,"Glass knife, DIY Simple Lockpick",FALSE,,Spoons,101,,Painting,neighborhood1_0a528d0a-972c-4954-a10a-4d70eca5e5d2,,FALSE
+104,104 Backyard,Glass knife,FALSE,,Sunset,101,,Painting,neighborhood1_36d1c646-9a97-4beb-bdcd-b3a0565fb7f3,,FALSE
+104,Greenview St,Mini electric lock pick,FALSE,,$1900 Sunset,101,,Painting,,,FALSE
+104,104 Frontyard,Lockpick,FALSE,,Wave,101,,Painting,neighborhood1_619995da-ee7a-4af6-bede-e1aff8714f38,,FALSE
+104 Backyard,Greenview St,Lockpick,FALSE,,Blue Vase in Living Room,101,,Vase,neighborhood1_c56fa8d3-11a2-460b-ba95-704352a2de56,,FALSE
+104 Frontyard,Greenview St,Climbing Gloves,FALSE,,Blue Vase in 2nd Floor Hallway,101,,Vase,neighborhood1_58361034-817e-41e2-98ff-5f6e205048dc,,FALSE
+104 Frontyard,104,Lockpick,FALSE,,Blue Vase in Backyard,101,,Vase,neighborhood1_fd961c83-e781-4211-a760-2d55e0a5d9ab,,FALSE
+105,Greenview St,"Lockpick, DIY Simple Lockpick",FALSE,,Dark Red Vase,101,,Vase,neighborhood1_0c158869-351b-4390-82ba-d4e252e00c71,,FALSE
+105,Greenview St,"DIY Simple Lockpick, Climbing Gloves",FALSE,,Globe,101,,Decoration,neighborhood1_f4a2ba59-fe5d-4474-a74a-3193165bf1d2,,FALSE
+105,105 Backyard,Glass knife,FALSE,,Golden Goblet left of Fireplcace,101,,Decoration,neighborhood1_f62c6662-d16d-4643-8ad9-747c09a53bf1,,FALSE
+105 Backyard,Greenview St,Lockpick,FALSE,,Golden Goblet right of Fireplace,101,,Decoration,neighborhood1_c82d809f-8715-42d4-8590-04980bffb7e8,,FALSE
+106,106 Sideroom,Lockpick,FALSE,,Golden Goblet in Bedroom,101,,Decoration,neighborhood1_0f3c229e-35b2-46a4-9aad-2cf4f401d850,,FALSE
+106,Greenview St,Lockpick,FALSE,,Golden Goblet in TV Bedroom,101,,Decoration,neighborhood1_7086e9c3-de21-4129-a6e8-553c23872325,,FALSE
+106 Backyard,Greenview St,Lockpick,FALSE,,Green Vase left of Fireplace,101,,Vase,neighborhood1_a94004c0-d858-4648-9c8d-cd58e8163ee2,,FALSE
+106 Sideroom,106 Backyard,,FALSE,,Green Vase in TV Bedroom inside Closet,101,,Vase,neighborhood1_f50ee559-8cd0-4844-8834-85af491ebdcf,,FALSE
+107,107 Yard,Glass knife,FALSE,,Green Vase in Closet Room 2nd Floor,101,,Vase,neighborhood1_6c83c1d1-6429-45b1-97f0-dce93272ea1b,,FALSE
+,,,FALSE,,Pendulum,101,,Decoration,neighborhood1_747ee484-9a21-478c-9b23-68a2a4a8c66a,,FALSE
+107,107 Yard,Mini electric lock pick,FALSE,,Piggy Bank in Kid's Bedroom,101,,Decoration,neighborhood1_e0e372dd-fee5-4140-85b8-8d18497e9d25,,FALSE
+107 Yard,Greenview St,DIY Simple Lockpick,FALSE,,Piggy Bank in TV Bedroom,101,,Decoration,neighborhood1_328f9131-2fc0-44f3-8bb8-985d1216e298,,FALSE
+107 Yard,Greenview St,Climbing Gloves,FALSE,,Vase - tall,101,,Vase,neighborhood1_dcb0b05e-fab9-4e77-836e-086b57938640,,FALSE
+108,108 Backyard,Glass knife,FALSE,,Vase 'Black&White' in Living Room,101,,Vase,neighborhood1_699fe524-0898-4916-a121-81996888cc0d,,FALSE
+108,Greenview St,Mini electric lock pick,FALSE,,Vase 'Black&White' in Kitchen,101,,Vase,neighborhood1_02103fa7-4575-4e0a-8553-4a4758f963d4,,FALSE
+108,Greenview St,Climbing Gloves,FALSE,,Yellow Vase on 1st Floor,101,,Vase,neighborhood1_0b8917cf-6cad-4679-8c94-a578d5a8ab84,,FALSE
+108,Greenview St,Glass knife,FALSE,,Yellow Vase on 2nd Floor,101,,Vase,neighborhood1_47e95080-b407-40e5-b350-3f646a7b11eb,,FALSE
+108 Backyard,Greenview St,Lockpick,FALSE,,Game Fat Max,101,,Software,neighborhood1_6a545849-99d3-472b-add9-b7a89d1d9ecf,,TRUE
+108 Backyard,Greenview St,Crowbar,FALSE,,Video Game' console in Living Room,101,,Video Game Electronic,neighborhood1_c1358951-975f-40f9-bba2-426c8ec3b9df,,FALSE
+108 Upstairs Living Room,108,Mini electric lock pick,FALSE,,Video game' console pad in Living Room,101,,Video Game Electronic,neighborhood1_923a06c8-eda1-4764-ba80-68065e53dad0,,FALSE
+109,Greenview St,Crowbar,FALSE,,Video game' console pad in TV Bedroom right of console pad,101,,Video Game Electronic,neighborhood1_de222c55-bff6-4bf5-b696-040f5dd9e2a0,,FALSE
+109,Greenview St,DIY Simple Lockpick,FALSE,,Video game' console pad in TV Bedroom left of console pad,101,,Video Game Electronic,neighborhood1_9017a98e-6517-42f5-b769-cb1308bcb7b5,,FALSE
+109,Greenview St,"DIY Simple Lockpick, Glass knife",FALSE,,Camera,101,,Camera,neighborhood1_c6c48f53-ca3f-4aa7-9ef8-f9296d7d989a,,FALSE
+110,Greenview St,,FALSE,,Ebricksson,101,,Communication Device,neighborhood1_4acb471a-742a-4da8-a86b-1be5dabcafe7,,FALSE
+111,Greenview St,DIY Simple Lockpick,FALSE,,Headphones,101,,Audio Device,neighborhood1_ccb2afe4-50d0-41e6-ade5-d220498e01b0,,FALSE
+112,112 Backyard,DIY Simple Lockpick,FALSE,,Headset,101,,Audio Device,neighborhood1_2d4b511a-77e4-46ba-bf0f-32cc000789c6,,FALSE
+112,Greenview St,Lockpick,FALSE,,Huway,101,"Safecracking tools, Hacking tools",Communication Device,neighborhood1_95da5c0c-fbfe-40b3-8399-142d0d926bdd,,FALSE
+112,112 Backyard,Glass knife,FALSE,,Leovon 100 to clear,101,Safecracking tools,Mobile Device,neighborhood1_6e0c1060-7c13-46b1-a573-552687a44e3e,,FALSE
+112 Backyard,Greenview St,DIY Simple Lockpick,FALSE,,Mouse,101,,Computer Peripheral,neighborhood1_6ea03016-dc8b-4b1e-b8f2-0c9e890c21cd,,FALSE
+112 Backyard,Greenview St,Climbing Gloves,FALSE,,Noke in Living Room Dresser,101,,Communication Device,neighborhood1_20b1742a-d266-4e43-b5b6-14df4090ca4b,,FALSE
+113,Greenview St,Mini electric lock pick,FALSE,,Noke on 2nd Floor inside Dresser,101,,Communication Device,neighborhood1_102a383a-9419-4eff-b0ef-221d9b6687f4,,FALSE
+113,Greenview St,Glass knife,FALSE,,Remote,101,,Television Equipment,neighborhood1_338f9015-0669-4bca-a040-ba4f3e3357e7,,FALSE
+113,Greenview St,Front door key 113,FALSE,,SomeSung,101,"Safecracking tools, Hacking tools",Mobile Device,neighborhood1_c076fc48-d4e4-4903-b804-cfd751fcd2d4,,FALSE
+113 Backyard,Greenview St,DIY Simple Lockpick,FALSE,,TV in Bedroom,101,,Television,neighborhood1_79dbcba2-552e-42c0-afd3-405f34650c77,,FALSE
+113 Backyard,Greenview St,Climbing Gloves,FALSE,,TV in Living Room,101,,Television,neighborhood1_c0701594-d1f8-4e4c-a212-a7eca5b71e0d,,FALSE
+113 Bedroom,113,Lockpick,FALSE,,USB Flash,101,,Computer Peripheral,neighborhood1_3c2b1b78-a9a6-4f4c-b7ea-4cb590b677f0,,FALSE
+113 Bedroom,113 Backyard,,FALSE,,Electric Guitar,101,,Musical Instrument,neighborhood1_91fbd676-ef75-4df9-b5eb-5ee223c974c5,,FALSE
+Greenview St,,,FALSE,,Old Yomaha Guitar,101,,Musical Instrument,neighborhood1_29998148-52f9-46cc-b817-0522cb03aa99,,FALSE
+,,,,,Bracelet,101,"Jewelry tools, Safecracking tools",Accessories,neighborhood1_b362d8a5-0c7f-454c-899e-57c4987bae05,,FALSE
+,,,,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",Accessories,neighborhood1_813dc134-6a91-4f58-8303-4ddda6b6b10b,,FALSE
 ,,,,,Coffee Machine,101,,Coffee Machine,neighborhood1_32314cc6-87b5-4d0c-83a5-2ddbaa1f9d99,,FALSE
 ,,,,,Esevoignas Wine,101,,Wine,neighborhood1_4f8da0c1-8f0a-4a66-860a-330441f88f22,,FALSE
 ,,,,,Glass Plate,101,,Tableware,neighborhood1_2f9b7ca5-6a7b-48bd-8283-bc3416bb9d67,,FALSE
@@ -78,8 +80,8 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Gift- blue,101,,Christmas,,,FALSE
 ,,,,,Gift - green,101,,Christmas,,,FALSE
 ,,,,,Gift - red,101,,Christmas,,,FALSE
-,,,,,Break or steal a painting in 101,101,,,,,FALSE
-,,,,,Break wine glasses in 101,101,Crowbar,,,,FALSE
+,,,,,Break or steal a painting in 101,101,,Painting,,,FALSE
+,,,,,Break wine glasses in 101,101,Crowbar,Wine,,,FALSE
 ,,,,,Break a window on the second floor in 101,101,Crowbar,,,,FALSE
 ,,,,,Aisan Cougar,101,Car lock pick gun,Vehicle,,,FALSE
 ,,,,,Sunset,102,,Painting,neighborhood1_7368db16-9faa-45e8-af83-846e6249843b,,FALSE
@@ -137,7 +139,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Gift - green,102,,Christmas,,,FALSE
 ,,,,,Gift - red,102,,Christmas,,,FALSE
 ,,,,,Break their dishes in 102,102,Crowbar,,,,FALSE
-,,,,,Break or steal a decoration in 102,102,,,,,FALSE
+,,,,,Break or steal a decoration in 102,102,,Decoration,,,FALSE
 ,,,,,Apple Vase,103,,Vase,neighborhood1_e1409c77-ec7d-4ac1-9f66-e92c284f3a73,,FALSE
 ,,,,,Golden Goblet on 2nd Floor on brown dresser,103,,Decoration,neighborhood1_f0771f35-4e08-4dd7-a37a-32fbce784abc,,FALSE
 ,,,,,Golden Goblet,103,,Decoration,,,FALSE
@@ -145,7 +147,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Metallic Vase on 2nd Floor on left side of black dresser,103,,Vase,neighborhood1_c3ea6fc9-0984-4476-909b-faed20e7981e,,FALSE
 ,,,,,Metallic Vase on 2nd Floor on right side of black dresser,103,,Vase,neighborhood1_41069d88-bedc-4442-8b2b-d351272e84aa,,FALSE
 ,,,,,Pendulum on 2nd Floor inside of black dresser,103,,Decoration,neighborhood1_2389169a-6595-4969-91c9-f7ff4453a2f7,,FALSE
-,,,,,Pendulum,103,,Decoration,neighborhood1_5c7268a6-847f-47a1-9126-043dba6c1c75,,FALSE
+,,,,,Pendulum in Office room,103,,Decoration,neighborhood1_5c7268a6-847f-47a1-9126-043dba6c1c75,,FALSE
 ,,,,,Red Vase,103,,Vase,neighborhood1_1d4a8f12-2415-4564-bba2-2ecef7f99672,,FALSE
 ,,,,,Tear Trophy,103,,Decoration,neighborhood1_3f3df329-f3f7-4be5-b352-aea39492c97f,,FALSE
 ,,,,,Vase 'Black&White' on 2nd Floor inside of black dresser,103,,Vase,neighborhood1_02e602ce-8b1b-4bfa-bddb-481dfb65618c,,FALSE
@@ -160,11 +162,11 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Xcube' console pad in Living Room on dresser left most side,103,,Video Game Electronic,neighborhood1_7c6fae74-fc0d-4001-a487-10879e069993,,FALSE
 ,,,,,Camera,103,,Camera,,,FALSE
 ,,,,,Ebricksson,103,,Communication Device,neighborhood1_770d45ff-3c26-4d8b-a450-0b3deffa5e3e,,FALSE
-,,,,,Headset in Master Bedroom,103,,Audio Device,neighborhood1_794137a1-b5b1-4239-ba30-38882359e13a,,FALSE
-,,,,,Headset,103,,Audio Device,neighborhood1_681e7413-0e48-4745-a622-2fc07f5ac71d,,TRUE
+,,,,,Headset in Master Bedroom,103,,Audio Device,neighborhood1_794137a1-b5b1-4239-ba30-38882359e13a,,TRUE
+,,,,,Headset in Master Bedroom,103,,Audio Device,neighborhood1_681e7413-0e48-4745-a622-2fc07f5ac71d,,FALSE
 ,,,,,Huway,103,Hacking tools,Communication Device,neighborhood1_3e0264a1-8e17-4e38-91eb-e425ece1ef3b,,FALSE
 ,,,,,Keyboard,103,,Computer Peripheral,neighborhood1_7fdb6ca6-6fcd-4a4d-8de4-590d1bef6f39,,FALSE
-,,,,,Lamp,103,,Lamp,,,FALSE
+,,,,,Lamp,103,,Lamp,neighborhood1_e11e2beb-f5b4-4cc7-93e4-24f87e3bfb03,,FALSE
 ,,,,,Mouse,103,,Computer Peripheral,neighborhood1_7eac2ee3-b16a-4e78-90ae-a2c540f97b9a,,FALSE
 ,,,,,Noke in Office room desk,103,,Communication Device,neighborhood1_5e91fba3-f2b5-4792-9fe2-4cd2e8f307f4,,FALSE
 ,,,,,Noke in Bathroom closet,103,,Communication Device,neighborhood1_5b70b006-df08-4fec-ba54-1f815a513747,,FALSE
@@ -195,7 +197,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Candy Bag,103,,Halloween,neighborhood1_a4281b86-f24c-47bd-83b1-180e964f92a3,,FALSE
 ,,,,,Gift- blue,103,,Christmas,,,FALSE
 ,,,,,Gift - red,103,,Christmas,,,FALSE
-,,,,,Break or steal their lamp in 103,103,,,,,FALSE
+,,,,,Break or steal their lamp in 103,103,,Lamp,,,FALSE
 ,,,,,Break their sink in 103,103,Crowbar,,,,FALSE
 ,,,,,Baptism,104,,Painting,neighborhood1_dd378fce-fc26-452c-866d-854dfc249002,,FALSE
 ,,,,,Daisy,104,,Painting,,,FALSE
@@ -215,9 +217,9 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Pendulum,104,,Decoration,neighborhood1_95061804-529f-49d2-98ca-398b9b11121e,,FALSE
 ,,,,,Vase - tall,104,,Vase,neighborhood1_5e6e6848-e8c4-4f0c-8b4a-2e064d05f56d,,FALSE
 ,,,,,Vase - wide,104,,Vase,neighborhood1_9dd53445-0df3-4134-a499-b188346d2b3e,,FALSE
-,,,,,Camera,104,,Camera,,,FALSE
+,,,,,Camera,104,,Camera,neighborhood1_02d19ea9-46f9-46f7-b028-d63c1d38d15c,,FALSE
 ,,,,,Damaged uPhone,104,,Communication Device,neighborhood1_11402ebb-0292-4d3b-9689-32f43d8b861c,,FALSE
-,,,,,Headphones,104,,Audio Device,neighborhood1_c96b45bd-1362-4dc9-b3af-902d0dee5df0,,FALSE
+,,,,,Headphones,104,,Audio Device,neighborhood1_c96b45bd-1362-4dc9-b3af-902d0dee5df0,,TRUE
 ,,,,,Headphones in Master Bedroom,104,,Audio Device,neighborhood1_446a40be-0f2a-4df4-a644-bfb714b0fd85,,FALSE
 ,,,,,Headset,104,,Audio Device,neighborhood1_02d19ea9-46f9-46f7-b028-d63c1d38d15c,,TRUE
 ,,,,,Jomaso Receiver,104,,Television Equipment,neighborhood1_2f30c3c9-7215-4a02-8c11-149871e72057,,FALSE
@@ -228,8 +230,8 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Remote,104,,Television Equipment,neighborhood1_f5c388d0-fef1-4b61-98f6-dde05599616c,,FALSE
 ,,,,,Small TV in Living Room,104,,Television,neighborhood1_8fa15d53-27c3-46d6-a74f-182030053880,,FALSE
 ,,,,,Small TV in 2nd Floor Bedroom,104,,Television,neighborhood1_1430a78f-ac51-43d0-8f9a-b30f8adea130,,FALSE
-,,,,,Speaker bottom left corner of Living Room,104,,Audio Device,neighborhood1_38a42bd4-0ac7-4938-9874-99e602613860,,FALSE
-,,,,,Speaker top right corner of Living Room,104,,Audio Device,neighborhood1_c9a80d6a-4820-4374-873d-aec0e3c764b8,,FALSE
+,,,,,Speaker in Living Room right side of TV,104,,Audio Device,neighborhood1_38a42bd4-0ac7-4938-9874-99e602613860,,FALSE
+,,,,,Speaker in Living Room left side of TV,104,,Audio Device,neighborhood1_c9a80d6a-4820-4374-873d-aec0e3c764b8,,FALSE
 ,,,,,USB Flash in 2nd Floor Bedroom inside white drawer,104,,Computer Peripheral,neighborhood1_52ad4d91-00ae-46db-8255-c7ee86ded07c,,FALSE
 ,,,,,Headset,104,,Computer Peripheral,neighborhood1_2c21e3bf-e943-4e3f-b8ea-14f071b8bb5d,,FALSE
 ,,,,,Bass Guitar,104,,Musical Instrument,neighborhood1_5d569d36-5968-49bc-8557-379702c2a0ea,,FALSE
@@ -266,7 +268,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Chess,105,,Toy,neighborhood1_e49b6d88-6e7d-411c-adfd-81c68733b771,,FALSE
 ,,,,,Golden Goblet on 1st Floor Bedroom,105,,Decoration,neighborhood1_77036fb7-3e8c-421b-a7ee-eee963fc1c23,,FALSE
 ,,,,,Golden Goblet,105,,Decoration,,,FALSE
-,,,,,Huway,105,Hacking tools,Communication Device,neighborhood1_4e9ef206-b8e1-4311-8c42-b339e357a8d4,,FALSE
+,,,,,Huway,105,Hacking tools,Communication Device,neighborhood1_4e9ef206-b8e1-4311-8c42-b339e357a8d4,,TRUE
 ,,,,,Headphones,105,,Audio Device,neighborhood1_ccfdaa9b-f245-4441-b4f3-372780f3053c,,FALSE
 ,,,,,Green Vase,105,,Vase,neighborhood1_252f2d52-4309-4686-bcf5-efa91471833d,,FALSE
 ,,,,,Metallic Vase,105,,Vase,neighborhood1_466336ef-43c3-4b36-8398-8141c9329857,,FALSE
@@ -282,7 +284,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Noke,105,,Communication Device,neighborhood1_1777f27c-3119-446b-97f3-483eab64a966,,FALSE
 ,,,,,Remote,105,,Television Equipment,neighborhood1_2ebd9ea9-b74e-4fb1-aa16-06ff862aa4c5,,FALSE
 ,,,,,Router,105,,Ethernet Device,neighborhood1_f16cc082-dc1d-4cff-8ac7-2fe7e38a6e0f,,FALSE
-,,,,,Small TV,105,,Television,,,FALSE
+,,,,,Small TV,105,,Television,neighborhood1_cbd307cb-7350-4606-ad09-89b4bcecaa07,,FALSE
 ,,,,,Autumn,105,,Painting,neighborhood1_9f31d2ac-7526-4c31-80c8-213a88105a74,,FALSE
 ,,,,,Speaker on 3rd Floor right side of TV,105,,Audio Device,neighborhood1_44d6e780-2740-468a-830a-13308022cdc6,,FALSE
 ,,,,,Speaker on 3rd Floor left side of TV,105,,Audio Device,neighborhood1_f1719a0d-7e6c-4ec8-b838-43c2a3f46deb,,FALSE
@@ -303,7 +305,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Gift- blue,105,,Christmas,,,FALSE
 ,,,,,Gift - green,105,,Christmas,,,FALSE
 ,,,,,Break their toilet in 105,105,Crowbar,,,,FALSE
-,,,,,Break or steal their TV in 105,105,,,,,FALSE
+,,,,,Break or steal their TV in 105,105,,Television,,,FALSE
 ,,,,,Sunset,106,,Painting,,,FALSE
 ,,,,,Wave,106,,Painting,neighborhood1_860ed1fd-5e71-4714-a63c-ce6d4a6a0008,,FALSE
 ,,,,,Golden Goblet,106,,Decoration,,,FALSE
@@ -324,7 +326,8 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Huway,106,Hacking tools,Communication Device,neighborhood1_4d29dbdf-b558-4e69-8c90-40cfb69d8b40,,FALSE
 ,,,,,Landline,106,,Communication Device,neighborhood1_e1c2d923-a5fe-4f98-a374-d7263f855c05,,FALSE
 ,,,,,Love,106,,Painting,neighborhood1_9152912c-9743-4087-96ff-4d65163fa96d,,FALSE
-,,,,,Remote,106,,Television Equipment,neighborhood1_328ffcfc-5415-4247-bd00-7f93865ba0d5,,FALSE
+,,,,,Remote in Living Room,106,,Television Equipment,neighborhood1_328ffcfc-5415-4247-bd00-7f93865ba0d5,,FALSE
+,,,,,Remote in Master Bedroom,106,,Television Equipment,neighborhood1_f852d0ef-c42c-4b8e-8632-ab68b51d8886,,FALSE
 ,,,,,SomeSung,106,Hacking tools,Mobile Device,neighborhood1_5008a769-900d-4cf4-8e2f-47587f4c4c3b,,FALSE
 ,,,,,USB Flash,106,,Computer Peripheral,neighborhood1_fb34cb2c-6aaa-4043-b48d-d96ce0baa0aa,,FALSE
 ,,,,,Coffee Machine,106,,Coffee Machine,neighborhood1_06cd6829-4e25-4987-9565-2725923b8c14,,FALSE
@@ -361,7 +364,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Flower on 2nd Floor near brown cabinet,107,,Painting,neighborhood1_c06dd8f3-ee9e-4534-a070-c1660d312d58,,FALSE
 ,,,,,Rose,107,,Painting,neighborhood1_4f03f886-3a50-4002-b726-fac6840b685e,,FALSE
 ,,,,,Flower Vase,107,,Vase,neighborhood1_d3f41b7d-83bc-4591-945d-0aef90e38cff,,FALSE
-,,,,,Vase - tall,107,,Vase,,,FALSE
+,,,,,Vase - tall,107,,Vase,neighborhood1_1088298f-7e28-4886-ae5f-4e7ecc733d6f,,FALSE
 ,,,,,Alarm Clock at Master Bedroom above white cabinet,107,,Clock,neighborhood1_a4e44598-5ce0-44d7-98af-fcf488d32451,,FALSE
 ,,,,,Alarm Clock at Master Bedroom inside white cabinet,107,,Clock,neighborhood1_73bbddab-d999-45f6-a735-e2cd4a01af55,,FALSE
 ,,,,,Damaged uPhone,107,,Communication Device,neighborhood1_a9567b95-ebfb-4b8a-8656-536adf59db7b,,FALSE
@@ -402,20 +405,23 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,$50 Cash at Living Room below white cabinet,107,,Paperware,neighborhood1_3bf09af1-0495-48a3-8864-64ffee43ae25,,FALSE
 ,,,,,$150 Cash Near Entrance inside brown drawer,107,,Paperware,neighborhood1_006f8fd6-1fb1-4f85-bd27-7535a003cb2f,,FALSE
 ,,,,,$150 Cash Near Entrance on brown drawer,107,,Paperware,neighborhood1_c07191f2-da80-4f05-bc94-8ce5ab3ed9b9],,FALSE
+,,,,,$15 Cash on white table,107 Yard,,Paperware,neighborhood1_9f929dc3-591c-46e5-8622-bfc969d691f6,,FALSE
+,,,,,$15 Cash on ground,107 Yard,,Paperware,neighborhood1_2affc830-bd05-4242-bdd1-c5434abacfa8,,FALSE
 ,,,,,Candy Bag,107 Yard,,Halloween,neighborhood1_9be5e08c-9074-487a-85fa-7cdf0c450c40,,FALSE
-,,,,,,,,,,,FALSE
+,,,,,$15 at Backyard,107 Yard,,Paperware,,,FALSE
 ,,,,,Gift - green,107,,Christmas,,,FALSE
 ,,,,,Break their toilet in 107,107,Crowbar,,,,FALSE
 ,,,,,Break their wine glasses in 107,107,Crowbar,,,,FALSE
 ,,,,,BeeBee across from Garage above white drawers,108,,Painting,neighborhood1_4a30223e-8cce-43f7-98c2-2f7d9cd47ccd,,FALSE
-,,,,,BeeBee,108,,Painting,neighborhood1_085b0c4a-d67f-4fa1-b760-f16d8d693bd5,,FALSE
+,,,,,BeeBee on 2nd Floor near staircase,108,,Painting,neighborhood1_085b0c4a-d67f-4fa1-b760-f16d8d693bd5,,FALSE
 ,,,,,China,108,,Painting,neighborhood1_b755b688-3a65-44ec-948f-1754eca666ed,,FALSE
 ,,,,,Daisy,108,,Painting,neighborhood1_f091291e-a542-42d5-ae09-738603895b42,,FALSE
 ,,,,,Flower next to Garage left of paintings,108,,Painting,neighborhood1_9e48edec-991d-4e0f-96d7-7e439b184d81,,FALSE
 ,,,,,Flower next to Garage inbetween of paintings,108,,Painting,neighborhood1_78d86ca6-9fe7-4cf9-b62a-c287b892e6d1,,FALSE
 ,,,,,Flower next to Garage right of paintings,108,,Painting,neighborhood1_82a32c5f-d3a0-429a-b34b-d519fa6e4a1b,,FALSE
 ,,,,,Flower at 2nd Floor near the stairs,108,,Painting,neighborhood1_037e732b-c230-4447-bc3b-6b9874251e3f,,FALSE
-,,,,,Flowers,108,,Painting,neighborhood1_35db3c12-9e0f-4703-9267-12ab0f80eba5,,FALSE
+,,,,,Flowers at 2nd Floor near locked Living Room door,108,,Painting,neighborhood1_35db3c12-9e0f-4703-9267-12ab0f80eba5,,FALSE
+,,,,,Flowers in Bedroom,108,,Painting,neighborhood1_ce0ab53e-bc53-46a4-9105-9876d5b2ceaa,,FALSE
 ,,,,,Rose,108,,Painting,neighborhood1_e44b6595-614d-45ba-9c63-1497a66e89c0,,FALSE
 ,,,,,Dark Red Vase in Living Room right of TV,108,,Vase,neighborhood1_faa20ea6-31f1-4dbe-a34a-8d8c34a7ebed,,FALSE
 ,,,,,Dark Red Vase in Bedroom on top of brown cabinet,108,,Vase,neighborhood1_2d1ed83a-730c-4ef6-a1d5-709b11f1698a,,FALSE
@@ -466,8 +472,8 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Candy Bag,108,,Halloween,neighborhood1_d4cc1aed-a343-4141-bc0a-fc0de1c06125,,FALSE
 ,,,,,Gift - green,108,,Christmas,,,FALSE
 ,,,,,Gift - red,108,,Christmas,,,FALSE
-,,,,,Break or steal a decoration in 108,108,,,,,FALSE
-,,,,,Steal a Daisy painting in 108,108,,,,,FALSE
+,,,,,Break or steal a decoration in 108,108,,Decoration,,,FALSE
+,,,,,Steal a Daisy painting in 108,108,,Painting,,,FALSE
 ,,,,,Old TV,109,,Television,neighborhood1_3e720aa8-9009-49e9-a565-ebdb83e7f83f,,FALSE
 ,,,,,Old Toaster,109,,Toaster,neighborhood1_7348eb03-2633-48f9-8bbd-986b499263bc,,FALSE
 ,,,,,Pot,109,,Pots and Pans,neighborhood1_f0c5e461-d953-44d0-8f88-53628ae9ea74,,FALSE
@@ -477,7 +483,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,$15 Cash in Bathroom left of trash bag,109,,Paperware,neighborhood1_a86d1100-1014-43f3-bf96-ff81b42f1bbc,,FALSE
 ,,,,,$15 Cash in Bedroom inside gray cabinet,109,,Paperware,neighborhood1_ca75d2d5-8b21-4b97-b14c-e7cf3b30812c,,FALSE
 ,,,,,$15 Cash in Bedroom below TV,109,,Paperware,neighborhood1_84d08897-dbd8-485e-a0e8-f6f7da1b5373,,FALSE
-,,,,,Front Door Key 109,109,,Key,,,FALSE
+,,,,,Front Door Key 109,109,,Key,neighborhood1_da3825fe-ce91-4a2b-8e0d-537f690e7c0a,Front door key 109,FALSE
 ,,,,,Autumn,110,,Painting,neighborhood1_3d157583-dd2c-410e-940e-d422ad30bd64,,FALSE
 ,,,,,Old Toaster,110,,Toaster,neighborhood1_3661579e-5970-445d-8ff7-031983d7fa8b,,FALSE
 ,,,,,Pot,110,,Pots and Pans,neighborhood1_f2a00797-08e8-40aa-ba96-61cc2bf71a5a,,FALSE
@@ -486,19 +492,19 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,$15 Cash in Kitchen above blue table,110,,Paperware,neighborhood1_66388c26-24ed-47a9-94b0-5274c9117511,,FALSE
 ,,,,,$15 Cash in Bedroom inside desk cabinet,110,,Paperware,neighborhood1_ec9d233d-aadb-41d7-9c0f-36c25832b412,,FALSE
 ,,,,,$15 Cash in Bedroom inside shoe cabinet,110,,Paperware,neighborhood1_ab2602ae-2313-4281-9504-aba1d7ec33d5,,FALSE
-,,,,,Break or steal the painting in 110,110,,,,,FALSE
-,,,,,Break their dishes in 110,110,Crowbar,,,,FALSE
+,,,,,Break or steal the painting in 110,110,,Painting,,,FALSE
+,,,,,Break their dishes in 110,110,Crowbar,Tableware,,,FALSE
 ,,,,,Old TV,111,,Television,neighborhood1_51a1dc00-bfe1-4b2c-93f1-bce94c0f0231,,FALSE
 ,,,,,Radio,111,,Audio Device,neighborhood1_e4f91c4b-1c01-4f19-84b8-7787371aad54,,FALSE
 ,,,,,Pot,111,,Pots and Pans,neighborhood1_6df0afc4-4062-477c-aab2-f29617f99233,,FALSE
-,,,,,Box with Shady Content,111,,Box,,,FALSE
+,,,,,Box with Shady Content,111,,Box,neighborhood1_46e7fcb8-8364-48ea-a244-be2519eccfdf,,FALSE
 ,,,,,$50 Cash inside grey cabinet right side,111,,Paperware,neighborhood1_bf20708c-39af-4162-a484-32ebce404912,,FALSE
 ,,,,,$50 Cash inside grey cabinet left side,111,,Paperware,neighborhood1_209aadea-b8be-4f14-9d78-082c65fd0d60,,FALSE
 ,,,,,Autumn,112,,Painting,neighborhood1_cf032140-2f55-4fbf-ae4d-1cde70097785,,FALSE
 ,,,,,Deer,112,,Painting,neighborhood1_e5a26e5d-67a5-4e3f-886e-95839ee8c8e9,,FALSE
-,,,,,Kiss,112,,Painting,,,FALSE
+,,,,,Kiss,112,,Painting,neighborhood1_72b0ccb2-27dc-4ee0-9e7d-d6330e6087f4,,FALSE
 ,,,,,Chess,112,,Toy,neighborhood1_7f72ab6c-2812-45bc-8923-7454fefceb00,,FALSE
-,,,,,Flower Vase,112,,Vase,,,FALSE
+,,,,,Flower Vase,112 Backyard,,Vase,neighborhood1_eb330c45-4458-4d76-a85c-161496dbff79,,FALSE
 ,,,,,Golden Goblet,112,,Decoration,neighborhood1_28373a43-5597-497e-b3d8-cdf8a1eddb24,,FALSE
 ,,,,,Golden Goblet,112,,Decoration,,,FALSE
 ,,,,,Grey Vase,112,,Vase,neighborhood1_3cd9a394-0bcc-4a65-9ac8-6bbb43fbf648,,FALSE
@@ -508,14 +514,14 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Alarm Clock,112,,Clock,neighborhood1_5254233e-2a14-4952-9082-5c9ff2e5dd40,,FALSE
 ,,,,,Camera,112,,Camera,neighborhood1_b64bf9c4-05b8-4cd4-8e11-a5a07e346000,,FALSE
 ,,,,,Landline,112,,Communication Device,neighborhood1_101d29bb-5548-4bae-9656-8e6a95ae63e6,,FALSE
-,,,,,Radio,112,,Audio Device,,,FALSE
+,,,,,Radio,112 Backyard,,Audio Device,neighborhood1_434372df-64bb-4cb0-ac28-b5be6baad835,,FALSE
 ,,,,,Remote,112,,Television Equipment,neighborhood1_feb2fc6f-ed8d-48b1-9028-0bc037c24c15,,FALSE
 ,,,,,Small TV in Living Room,112,,Television,neighborhood1_0ad21980-8b56-422f-bf84-c21d1794e312,,FALSE
 ,,,,,Small TV in Laundry Room,112,,Television,neighborhood1_8441f58e-0437-48c1-973b-2c68d26a2c57,,FALSE
 ,,,,,USB Flash,112,,Computer Peripheral,neighborhood1_aae878bd-532c-4030-8193-c7b643fcbbfc,,FALSE
 ,,,,,Bracelet,112,"Jewelry tools, Safecracking tools",Accessories,neighborhood1_e2d7feec-64db-46ae-a90e-c6739a1e3d2c,,FALSE
 ,,,,,Coffee Machine,112,,Coffee Machine,neighborhood1_74d1597e-a9dc-4d42-8ca1-3ceae10628c1,,FALSE
-,,,,,Glass Cup,112,,Tableware,,,FALSE
+,,,,,Glass Cup,112 Backyard,,Tableware,neighborhood1_f04b9795-e965-424a-b51b-a942bd8b5a66,,FALSE
 ,,,,,Glass Cup,112,,Tableware,,,FALSE
 ,,,,,Old Toaster,112,,Toaster,,,FALSE
 ,,,,,Saucepan,112,,Pots and Pans,neighborhood1_acb89dd9-367f-4548-87d5-42ece9373562,,FALSE
@@ -527,6 +533,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,$15 Cash in Kitchen on dining table,112,,Paperware,neighborhood1_8c4713fa-2a25-4d36-b9b2-4701e3435a03,,FALSE
 ,,,,,$15 Cash in Master Bedroom inside safe bottom side,112,Safecracking tools,Paperware,neighborhood1_26f4f715-7a10-4c94-bae8-93eb76566334,,FALSE
 ,,,,,$15 Cash in Master Bedroom inside safe top side,112,Safecracking tools,Paperware,neighborhood1_79141d41-cb24-4487-9b86-a59db539bce9,,FALSE
+,,,,,$15 Cash in Backyard,112 Backyard,,Paperware,neighborhood1_74c0a2f7-adb8-485d-a44a-0e71c1d75e1e,,FALSE
 ,,,,,$50 Cash in Laundry Room inside grey container,112,,Paperware,neighborhood1_f225c348-775f-41ed-b4b7-25491c0e7bba,,FALSE
 ,,,,,Candy Bag,112,,Halloween,neighborhood1_5368c04e-827b-47b2-8148-d3819f656598,,FALSE
 ,,,,,Gift- blue,112,,Christmas,,,FALSE
@@ -554,6 +561,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Radio,113,,Audio Device,neighborhood1_ae518bcc-d17c-4e2b-91ac-2b58ff639c44,,FALSE
 ,,,,,Remote,113,,Television Equipment,neighborhood1_829d727d-3fa9-4bdd-affd-9dfd5d487a6c,,FALSE
 ,,,,,Router at Hallway on top of brown drawers,113,,Ethernet Device,neighborhood1_9f40abbb-af59-42f0-9b64-c0dfd392557e,,FALSE
+,,,,,Router in Living Room on top of brown drawers,113,,Ethernet Device,neighborhood1_930a595f-936e-4b56-88e6-658ecf2f50d3,,FALSE
 ,,,,,Router in Kid's Bedroom,113,,Ethernet Device,neighborhood1_6164c355-2680-4e7f-b2e3-5b811a955779,,FALSE
 ,,,,,Small TV at Living Room,113,,Television,neighborhood1_cff938bb-a582-4ef3-bb05-36ae1398ec86,,FALSE
 ,,,,,Small TV in Kid's Bedroom inside clothes cabinet,113,,Television,neighborhood1_1b3d45ca-0c50-4cea-bdd7-d76499500b6c,,FALSE
@@ -585,7 +593,7 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Break or steal the pear decoration in 113,113,,,,,FALSE
 ,,,,,Headphones,102 Yard,,Audio Device,neighborhood1_76674cb9-9592-4394-8bdb-a274d16d3940,,FALSE
 ,,,,,USB Flash,102 Yard,,Computer Peripheral,neighborhood1_d245029d-8279-48b6-901d-3e4f47e08094,,FALSE
-,,,,,Video game' console,104 Frontyard,,Video Game Electronic,neighborhood1_7211dda3-eae1-4d16-95c8-c477ffa33ed3,,FALSE
+,,,,,Radio,104 Frontyard,,Audio Device,neighborhood1_7211dda3-eae1-4d16-95c8-c477ffa33ed3,,FALSE
 ,,,,,Rose Piano,106 Sideroom,,Painting,neighborhood1_33739604-a640-47f6-b681-9f457f11838f,,FALSE
 ,,,,,Harddrive,106 Sideroom,,Computer Peripheral,neighborhood1_08230908-ac7d-4e9a-ad73-afb8ff9aa78d,,FALSE
 ,,,,,Headphones,106 Sideroom,,Audio Device,neighborhood1_a1ae5fe0-f7ec-490d-9e02-e4c62fa354a3,,FALSE
@@ -610,13 +618,13 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,Harddrive,108 Upstairs Living Room,,Computer Peripheral,neighborhood1_66e9f9a4-ee98-4328-a309-a7dd6db1b748,,FALSE
 ,,,,,Jomaso Receiver,108 Upstairs Living Room,,Television Equipment,neighborhood1_13803dae-8f70-4180-a384-917917841782,,FALSE
 ,,,,,Remote,108 Upstairs Living Room,,Television Equipment,neighborhood1_c8a6f7ee-df34-4669-9238-fcfb5cb79d9b,,FALSE
-,,,,,Speaker,108 Upstairs Living Room,,Audio Device,neighborhood1_0f8e0b6e-3a7a-49cf-b580-1d81402f8d31,,FALSE
+,,,,,Speaker on right side of TV,108 Upstairs Living Room,,Audio Device,neighborhood1_0f8e0b6e-3a7a-49cf-b580-1d81402f8d31,,FALSE
 ,,,,,TV,108 Upstairs Living Room,,Television,neighborhood1_fa9d6c36-e2d7-4666-97f5-b1563ed29f8c,,FALSE
 ,,,,,$50 Cash Below TV left side,108 Upstairs Living Room,,Paperware,neighborhood1_12b98686-cd60-4293-8c3b-35591a2a40bc,,FALSE
 ,,,,,$50 Cash Below TV right side,108 Upstairs Living Room,,Paperware,neighborhood1_b65df24d-20fe-4864-b39d-8d7cfcf72aa9,,FALSE
-,,,,,Harddrive,109 Upstairs Living Room,,Computer Peripheral,neighborhood1_30bb074e-faa3-4a8b-9025-0d7bdb04b3a5,,FALSE
-,,,,,Speaker,109 Upstairs Living Room,,Audio Device,neighborhood1_b0c62aa5-b91a-4618-96d1-d1e2f2119f60,,FALSE
-,,,,,Harddrive,110 Upstairs Living Room,,Computer Peripheral,neighborhood1_d1b968e2-a0de-4882-87c7-259cd7e59c2f,,FALSE
+,,,,,Harddrive inside top left drawer right side,108 Upstairs Living Room,,Computer Peripheral,neighborhood1_30bb074e-faa3-4a8b-9025-0d7bdb04b3a5,,FALSE
+,,,,,Speaker on left side of TV,108 Upstairs Living Room,,Audio Device,neighborhood1_b0c62aa5-b91a-4618-96d1-d1e2f2119f60,,FALSE
+,,,,,Harddrive inside top left drawer left side,108 Upstairs Living Room,,Computer Peripheral,neighborhood1_d1b968e2-a0de-4882-87c7-259cd7e59c2f,,FALSE
 ,,,,,Headphones,113 Backyard,,Audio Device,neighborhood1_487631f4-a3a6-4c63-bc94-a7b8221689d6,,FALSE
 ,,,,,Radio,113 Backyard,,Audio Device,neighborhood1_c08c5b66-dcaa-4017-9ecb-947734749bfd,,FALSE
 ,,,,,Baptism,113 Bedroom,,Painting,neighborhood1_20b6c28d-9646-4efa-9692-b723953c87cf,,FALSE
@@ -646,5 +654,3 @@ Greenview St,,,FALSE,,Emerald Bracelet,101,"Jewelry tools, Safecracking tools",A
 ,,,,,104 - Possible loot location tip,Greenview St,,,,,FALSE
 ,,,,,105 - House security tip,Greenview St,,,,,FALSE
 ,,,,,105 - Possible loot location tip,Greenview St,,,,,FALSE
-,,,,,,,,,,,FALSE
-,,,,,,,,,,,FALSE

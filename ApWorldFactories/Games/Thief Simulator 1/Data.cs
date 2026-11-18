@@ -4,14 +4,27 @@ namespace ApWorldFactories.Games.Thief_Simulator_1;
 
 public readonly struct ItemRowData(DataArray param)
 {
-    [Mark] public readonly string RawName = param.Get(false);
-    public readonly string Name = param.Get().LowerReplace();
+    [Mark] public readonly string RawName = param;
+    [Mark] public readonly string Skill = param;
+    [Mark] public readonly string ItemId = param;
+    [Mark] public readonly bool DoNotInclude = param;
+
+    public string Name => RawName.LowerReplace();
+    public string Ability => Skill.Split(" lvl ")[0];
+    public int AbilityAmount => Skill is "None" ? 0 : int.Parse(Skill.Split(" lvl ")[1]);
 }
 
 public readonly struct LootTypeRowData(DataArray param)
 {
     [Mark] public readonly string Type = param;
     [Mark] public readonly SeasonalLoot Season = param.GetEnum(SeasonalLoot.None);
+}
+
+public readonly struct SkillsRowData(DataArray param)
+{
+    [Mark] public readonly string Name = param;
+    public string Ability => Name.Split(" lvl ")[0];
+    public int AbilityAmount => Name is "None" ? 0 : int.Parse(Name.Split(" lvl ")[1]);
 }
 
 public readonly struct RegionRowData(DataArray param) : ILogicSectorDataType<string, RegionRowData>
