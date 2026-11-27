@@ -11,7 +11,7 @@ public class ShelveThePotions : BuildData
     public override string GameName => "Shelve the Potions";
     public override string GameFolder => "Shelve the Potions!";
     public override string ApWorldName => "shelve_the_potions";
-    public override string WorldVersion => "0.1.0";
+    public override string WorldVersion => "0.1.1";
     public string[] PuzzleTypes = [];
     public string[][] RawPotionPuzzles = [];
     public Dictionary<string, string[]> PotionPuzzles = [];
@@ -29,12 +29,11 @@ public class ShelveThePotions : BuildData
     {
         options_fact.AddCheckOptions(method =>
             method
-               .AddCode("items = random.choice(random_starting_config)")
-               .AddCode("items2 = random.choice(random_starting_config)")
-               .AddCode("world.starting_color = items[0]")
-               .AddCode("world.starting_puzzle = items[1]")
-               .AddCode("world.starting_color2 = items2[0]")
-               .AddCode("world.starting_puzzle2 = items2[1]")
+               .AddCode("items = random.sample(random_starting_config, k=2)")
+               .AddCode("world.starting_color = items[0][0]")
+               .AddCode("world.starting_puzzle = items[0][1]")
+               .AddCode("world.starting_color2 = items[1][0]")
+               .AddCode("world.starting_puzzle2 = items[1][1]")
         );
     }
 
