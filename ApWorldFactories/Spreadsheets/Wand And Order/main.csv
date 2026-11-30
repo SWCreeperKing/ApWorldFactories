@@ -1,0 +1,79 @@
+Section,Items,,Name,,Check,Id,Mega Ids
+Purple Tarots,"The Tower,The Star,The Moon,The Sun,Judgement,The World, Justice,The Hanged Man,Death,Temperance,The Devil",,Knight of Cups,,Zone 1: Water Speed Mushroom,bush_900100720,null
+Wand Tarots,"Ace of Wands,Two of Wands,Three of Wands,Four of Wands,Five of Wands,Six of Wands,Seven of Wands,Eight of Wands,Nine of Wands,Ten of Wands,Page of Wands,Knight of Wands,Queen of Wands,King of Wands",,Ace of Wands,,Zone 1: Water Back Section Left Bush,bush_1358902577,bush_1506189305
+Blue Tarots,"The Fool,The Magician,The High Priestess,The Empress,The Emperor, The Hierophant,The Lovers,The Chariot,Strength,The Hermit,Wheel of Fortune",,The Emperor,,Zone 1: Water Back Section Right Bush,bush_1285658297,bush_1564920163
+Pentacle Tarots,"Ace of Pentacles,Two of Pentacles,Three of Pentacles,Four of Pentacles,Five of Pentacles,Seven of Pentacles,Eight of Pentacles,Nine of Pentacles,Ten of Pentacles,Page of Pentacles,Knight of Pentacles,Queen of Pentacles,King of Pentacles,Six of Pentacles",,Three of Swords,,Zone 1: Water Front Section Left Bush,bush_1806981977,bush_1808541955
+Cup Tarots,"Ace of Cups,Two of Cups,Three of Cups,Five of Cups,Six of Cups,Seven of Cups,Eight of Cups,Nine of Cups,Page of Cups,Ten of Cups,Queen of Cups,Knight of Cups,King of Cups,Four of Cups",,Eight of Wands,,Zone 1: Water Front Section Right Bush,bush_1011625041,bush_1071055833
+Sword Tarots,"Ace of Swords,Two of Swords,Three of Swords,Four of Swords,Five of Swords,Six of Swords,Seven of Swords,Eight of Swords,Nine of Swords,Ten of Swords,Page of Swords,Knight of Swords,Queen of Swords,King of Swords",,Judgement,,Zone 1: Web Near Water in Entryway,web_362,web_991
+,,,Six of Pentacles,,Zone 1: Web Above Entryway,web_859,web_5826
+,,,Queen of Cups,,Zone 1: Web Leading to Entryway,web_990,web_460
+,,,The Sun,,Zone 1: Web Top of Middle Entrance,web_68,web_2202
+,,,Four of Wands,,Zone 1: Web Above Legend in the Middle Section,web_977,web_2987
+,,,Seven of Wands,,Zone 1: Web in Top of Middle Section,web_975,web_843
+,,,Ten of Cups,,Zone 1: Web Above Painting in Back Section,web_974,web_6091
+,,,Knight of Wands,,Zone 1: Web Above Shelf in Back Section,web_158,web_5705
+,,,The Devil,,Zone 1: Dirt in Center of Front Section,dirt_-1004,dirt_-1027
+,,,Five of Cups,,Zone 1: Dirt in Middle Section,dirt_-1005,dirt_-1028
+,,,The Hanged Man,,Zone 1: Dirt in Entryway,dirt_-1007,null
+,,,Ten of Wands,,Zone 1: Dirt in Center of Back Section,dirt_-1008,dirt_-1030
+,,,Seven of Cups,,Zone 1: Dirt in Back Section Corner,dirt_-1006,dirt_-1029
+,,,Wheel of Fortune,,Zone 1: Painting Left of Entryway,pic_-1003,pic_-1026
+,,,Five of Swords,,Zone 1: Painting Right in Entryway,pic_-1002,pic_-1025
+,,,The Lovers,,Zone 1: Painting Left of Back Section,pic_-1000,pic_-1023
+,,,The Fool,,Zone 1: Painting Right of Back Section,pic_-1001,pic_-1024
+,,,The Star,,Zone 1: Painting Under Tarot Stairs,null,pic_-1044
+,,,The High Priestess,,Zone 1: Web Under Tarot Stairs,null,web_7036
+,,,Queen of Swords,,,,
+,,,Four of Cups,,,,
+,,,Queen of Pentacles,,,,
+,,,The Moon,,,,
+,,,Death,,,,
+,,,Strength,,,,
+,,,The Hermit,,,,
+,,,Justice,,,,
+,,,Ace of Pentacles,,,,
+,,,Seven of Pentacles,,,,
+,,,Four of Swords,,,,
+,,,Five of Pentacles,,,,
+,,,The Empress,,,,
+,,,King of Cups,,,,
+,,,Two of Wands,,,,
+,,,Four of Pentacles,,,,
+,,,Eight of Cups,,,,
+,,,Ace of Cups,,,,
+,,,Two of Pentacles,,,,
+,,,Two of Cups,,,,
+,,,King of Swords,,,,
+,,,Ten of Swords,,,,
+,,,Nine of Swords,,,,
+,,,The Magician,,,,
+,,,Nine of Pentacles,,,,
+,,,Three of Wands,,,,
+,,,Eight of Pentacles,,,,
+,,,Page of Wands,,,,
+,,,Seven of Swords,,,,
+,,,The Tower,,,,
+,,,The Chariot,,,,
+,,,Temperance,,,,
+,,,Six of Cups,,,,
+,,,Three of Cups,,,,
+,,,King of Pentacles,,,,
+,,,Eight of Swords,,,,
+,,,King of Wands,,,,
+,,,The Hierophant,,,,
+,,,Nine of Wands,,,,
+,,,Six of Wands,,,,
+,,,Two of Swords,,,,
+,,,Page of Swords,,,,
+,,,Three of Pentacles,,,,
+,,,Queen of Wands,,,,
+,,,Knight of Pentacles,,,,
+,,,The World,,,,
+,,,Page of Cups,,,,
+,,,Page of Pentacles,,,,
+,,,Five of Wands,,,,
+,,,Ten of Pentacles,,,,
+,,,Knight of Swords,,,,
+,,,Nine of Cups,,,,
+,,,Ace of Swords,,,,
+,,,Six of Swords,,,,

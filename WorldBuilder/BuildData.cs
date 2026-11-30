@@ -24,7 +24,7 @@ public abstract class BuildData
     public virtual string MainSheetGid => "0";
     public virtual bool IsManual => false;
 
-    public virtual string GamePath => SteamDirectory is "" ? "" : $"{SteamDirectory}/{GameName}";
+    public virtual string GamePath => SteamDirectory is "" ? "" : $"{SteamDirectory}/{GameFolder}";
 
     public virtual string WriteOutputDirectory => SteamDirectory is "" || ModFolderName is ""
         ? $"{RawOutputPath}{GameFolder}"

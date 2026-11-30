@@ -49,11 +49,27 @@ public class GraphBuilder(string gameName, string[][] locationDoubleArray, Func<
         return this;
     }
 
+    public GraphBuilder AddLocation(string region, string location, bool isEvent = false,
+        string placedItem = "")
+    {
+        if (!Regions.ContainsKey(region)) AddRegion(region);
+        Regions[region].Locations.Add(new GraphLocation(location, GetRule(location), isEvent, placedItem));
+        return this;
+    }
+
     public GraphBuilder AddEventLocation(string region, Func<string, string> getRule, string eventLocation,
         string ruleLocation, string placedItem = "")
     {
         if (!Regions.ContainsKey(region)) AddRegion(region);
         Regions[region].Locations.Add(new GraphLocation(eventLocation, getRule(ruleLocation), true, placedItem));
+        return this;
+    }
+    
+    public GraphBuilder AddEventLocation(string region, string eventLocation,
+        string ruleLocation, string placedItem = "")
+    {
+        if (!Regions.ContainsKey(region)) AddRegion(region);
+        Regions[region].Locations.Add(new GraphLocation(eventLocation, GetRule(ruleLocation), true, placedItem));
         return this;
     }
 
