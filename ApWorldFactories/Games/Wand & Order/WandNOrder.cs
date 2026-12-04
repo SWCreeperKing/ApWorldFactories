@@ -13,7 +13,10 @@ public class WandNOrder : BuildData
     public override string ApWorldName => "wand_n_order";
     public override string WorldVersion => "0.1.0";
     public override string GoogleSheetId => "1Zq0zBwnzfX6-tXp-KYfGH2fOWjWkgCT7qPn-rYSTFL0";
-    public override Dictionary<string, string> SheetGids => new() { ["2"] = "372909059", ["3"] = "542117436", ["submap"] = "548219085" };
+
+    public override Dictionary<string, string> SheetGids
+        => new() { ["2"] = "372909059", ["3"] = "542117436", ["submap"] = "548219085" };
+
     public override LocalFillSettings LocalFillSettings => new(35, 10);
 
     public ContainersRowData[] AllContainers = [];
@@ -112,12 +115,11 @@ public class WandNOrder : BuildData
                       "containers", ItemFactory.ItemClassification.Progression,
                       list: [.. AllContainers.Select(c => c.Section)]
                   ).AddItem("Dust Bnuy", ItemFactory.ItemClassification.Filler)
-                 .AddCreateItems(method => method
-                                          .CreateItemsFromList(
-                                               "containers", exclusionCondition: "item == world.starting_item"
-                                           )
-                                          .BalanceLocalFill()
-                                          .FillRemainingWithItem("Dust Bnuy")
+                 .AddCreateItems(method =>
+                      method
+                         .CreateItemsFromList("containers", exclusionCondition: "item == world.starting_item")
+                         .BalanceLocalFill()
+                         .FillRemainingWithItem("Dust Bnuy")
                   );
     }
 
