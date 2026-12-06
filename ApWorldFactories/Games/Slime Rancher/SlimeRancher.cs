@@ -290,16 +290,15 @@ public class SlimeRancher : BuildData
             )
            .AddLocations(
                 "corporate_locations",
-                CorporateLocationMap.Values.SelectMany(locs => locs.Select(loc => (string[])[loc, "The Lab"]))
+                CorporateLocationMap.Values.SelectMany(locs => locs.Select(loc => (string[])[loc, "The Ranch"]))
             )
            .AddLocations("gates", GateData.Select(line => (string[])[line.Name, line.FromArea]))
            .AddLocations("plorts", PlortTypes.Select(plort => $"Sell a {plort}"))
            .AddLocations(
                 "gadget_blueprints",
-                [.. GadgetData.Select(g => (string[])[g.Gadget, g.GetBlueprintRegion(InteractablePlacement)])]
+                [.. GadgetData.Select(g => (string[])[$"Find {g.Gadget} Blueprint", g.GetBlueprintRegion(InteractablePlacement)])]
             )
-           .AddLocations("gadget_crafts", [.. GadgetData.Select(g => (string[])[$"Craft: {g.Gadget}", "The Lab"])])
-            ;
+           .AddLocations("gadget_crafts", [.. GadgetData.Select(g => (string[])[$"Craft: {g.Gadget}", g.Region])]);
     }
 
     public override void Items(ItemFactory item_fact)
@@ -489,6 +488,7 @@ public class SlimeRancher : BuildData
                     )
                    .AddLocationsFromList("corporate_locations", condition: "world.options.include_7z")
                    .AddLocationsFromList("gadget_blueprints", condition: "world.options.gadgetsanity")
+                   .AddLocationsFromList("gadget_crafts", condition: "world.options.gadgetsanity")
                    .AddEventLocations(
                         locations:
                         [
@@ -522,13 +522,16 @@ public class SlimeRancher : BuildData
                         "options.gadgetsanity",
                         [
                             .. MaterialData.SelectMany(mat => mat.Locations.Select(l => new EventLocationData(
-                                        l, mat.Material, mat.Material, mat.Material
+                                        l, $"{mat.Material} ({l})", mat.Material, mat.Material
                                     )
                                 )
                             ),
                         ]
                     )
                    .AddEventLocationsFromList("gates", item: "f\"Opened Gate: {location[0]}\"")
+                   .AddEventLocationsFromList(
+                        "gadget_crafts", item: "location[0]", condition: "world.options.gadgetsanity"
+                    )
                    .AddLocations(
                         "options.plortsanity > 0",
                         [
@@ -545,18 +548,22 @@ public class SlimeRancher : BuildData
 
     public override void Init(WorldInitFactory init_fact)
     {
+        var locationGroups =
+            InteractableSector.Select(data => (LocationMap[data.Region], data.VagueName))
+                              .GroupBy(t => t.Item1)
+                              .ToDictionary(
+                                   g => g.Key,
+                                   g => (ICollection)new StringCollection([.. g.Select(t => t.VagueName)])
+                               );
+
+        locationGroups["blueprints"] = new Collection("[bp[0] for bp in gadget_blueprints]");
+        locationGroups["gadgets"] = new Collection("[craft[0] for craft in gadget_crafts]");
+
         init_fact
            .UseItemGroups(
                 new Dictionary<string, string> { ["unlocks"] = "region_unlocks", ["blueprints"] = "blueprint_items" }
             )
-           .UseLocationGroups(
-                InteractableSector.Select(data => (LocationMap[data.Region], data.VagueName))
-                                  .GroupBy(t => t.Item1)
-                                  .ToDictionary(
-                                       g => g.Key,
-                                       g => (ICollection)new StringCollection([.. g.Select(t => t.VagueName)])
-                                   )
-            )
+           .UseLocationGroups(locationGroups)
            .AddUseUniversalTrackerPassthrough(yamlNeeded: false)
            .UseGenerateEarly(method =>
                 method.CreatePushPrecollected("Region Unlock: Dry Reef", "self.options.start_with_dry_reef")
@@ -588,5 +595,7 @@ public class SlimeRancher : BuildData
            .UseGenerateOutput(method => method.PumlGenCode());
     }
 
-    public override GraphBuilder GenerateGraphViz(WorldFactory worldFactory, GraphBuilder builder) => builder;
+    public override GraphBuilder GenerateGraphViz(WorldFactory worldFactory, GraphBuilder builder)
+        => builder.ForEachOf(GateData, d => builder.AddEventLocation(d.ToArea, d.Name, $"Opened Gate: {d.Name}"))
+                  .ForEachOf(GadgetData, g => builder.AddEventLocation(g.Region, $"Event: Craft: {g.Gadget}", $"Craft: {g.Gadget}", placedItem:$"Craft: {g.Gadget}"));
 }

@@ -11,13 +11,13 @@ public class WandNOrder : BuildData
     public override string GameName => "Wand And Order";
     public override string GameFolder => "WandAndOrder";
     public override string ApWorldName => "wand_n_order";
-    public override string WorldVersion => "0.1.0";
+    public override string WorldVersion => "0.1.1";
     public override string GoogleSheetId => "1Zq0zBwnzfX6-tXp-KYfGH2fOWjWkgCT7qPn-rYSTFL0";
 
     public override Dictionary<string, string> SheetGids
         => new() { ["2"] = "372909059", ["3"] = "542117436", ["submap"] = "548219085" };
 
-    public override LocalFillSettings LocalFillSettings => new(35, 10);
+    public override LocalFillSettings LocalFillSettings => new(35, 10, 100);
 
     public ContainersRowData[] AllContainers = [];
     public ContainersRowData[] Zone1Containers = [];
@@ -72,40 +72,51 @@ public class WandNOrder : BuildData
     public override void Options(OptionsFactory options_fact)
     {
         options_fact.AddOption("Map", "Which map to do", new Choice(0, "Normal", "Mega"))
-                    .AddCheckOptions(method => method.AddCode(
-                             $"world.starting_item = random.choice([{string.Join(", ", Zone1Containers.Select(c => $"\"{c.Section}\""))}])"
+                    .AddCheckOptions(m =>
+                         m.AddCode(
+                             $"world.starting_item = {m.Random.Choice([.. Zone1Containers.Select(z => z.Section)])}"
                          )
-                     );
+                     )
+            ;
     }
 
     public override void Locations(LocationFactory location_fact)
     {
         CheckRowData[][] allZones = [Zone1, Zone2, Zone3];
         ItemsRowData[][] allItems = [Zone1ItemsData, Zone2ItemsData, Zone3ItemsData];
+        var zoneMegaMapRandom = ZoneMegaMap.ToArray();
+        var zoneMapRandom = allZones[0].ToArray();
+        Random.Shared.Shuffle(zoneMegaMapRandom);
+        Random.Shared.Shuffle(zoneMapRandom);
         location_fact
            .AddLocations(
                 "normal_map_startings",
                 Indexes.SelectMany(i =>
-                    allZones[i]
-                       .Select(c => (string[])[c.Name, $"Zone {i + 1}"])
-                ).Concat(
-                    Indexes.SelectMany(i =>
-                        allItems[i].Take(2)
-                                   .Select(d => (string[])[$"Complete: {d.Name}", $"Zone {i + 1}"])
-                    )
-                )
+                    allItems[i].Take(2)
+                               .Select(d => (string[])[$"Complete: {d.Name}", $"Zone {i + 1}"])
+                ).Concat(zoneMapRandom.Take(5).Select(c => (string[])[c.Name, "Zone 1"]))
             ).AddLocations(
                 "mega_map_startings",
-                ZoneMegaMap.Select(c => (string[])[c.Name, "Zone Mega"])
-                           .Concat(AllItemsData.Take(2).Select(d => (string[])[$"Complete: {d.Name}", "Zone Mega"]))
+                zoneMegaMapRandom.Take(5).Select(c => (string[])[c.Name, "Zone Mega"])
+                                 .Concat(
+                                      AllItemsData.Take(2).Select(d => (string[])[$"Complete: {d.Name}", "Zone Mega"])
+                                  )
             )
            .AddLocations(
                 "normal_map",
-                Indexes.SelectMany(i => allItems[i].Skip(2)
-                                                   .Select(d => (string[])[$"Complete: {d.Name}", $"Zone {i + 1}"])
-                )
+                Indexes.Skip(1).SelectMany(i =>
+                    allZones[i]
+                       .Select(c => (string[])[c.Name, $"Zone {i + 1}"])
+                ).Concat(
+                    Indexes.SelectMany(i => allItems[i].Skip(2)
+                                                       .Select(d => (string[])[$"Complete: {d.Name}", $"Zone {i + 1}"])
+                    )
+                ).Concat(zoneMapRandom.Skip(5).Select(c => (string[])[c.Name, "Zone 1"]))
             ).AddLocations(
-                "mega_map", AllItemsData.Skip(2).Select(d => (string[])[$"Complete: {d.Name}", "Zone Mega"])
+                "mega_map",
+                zoneMegaMapRandom.Skip(5).Select(c => (string[])[c.Name, "Zone Mega"]).Concat(
+                    AllItemsData.Skip(2).Select(d => (string[])[$"Complete: {d.Name}", "Zone Mega"])
+                )
             );
     }
 

@@ -3,7 +3,7 @@ Menu,The Ranch,No,,No,0,,,None,,Menu,Menu
 The Ranch,The Grotto,No,The Grotto,No,0,,,None,,The Ranch,"The Ranch, The Grotto, The Overgrowth, The Lab, The Docks, Upgrades"
 The Ranch,The Overgrowth,No,The Overgrowth,No,0,,,None,,Dry Reef,"Dry Reef - Main, Dry Reef - Beach, Dry Reef - Ring Island, Dry Reef - Offshoot"
 The Ranch,The Lab,No,The Lab,No,0,,,None,,The Slime Sea,"The Slime Sea - That One Platform I Refused To Put As A Region Until Now, The Slime Sea - Between Grotto and Dry Reef Island 1, The Slime Sea - Between Grotto and Dry Reef Island 2, The Slime Sea - Mustache Shrine, The Slime Sea - Off Moss Blanket"
-The Overgrowth,The Docks,No,The Docks,No,0,,,None,,Indigo Quarry,"Indigo Quarry - Before First Bridge, Indigo Quarry - After The Bridge, Indigo Quarry - Ash Isles, Indigo Quarry - Ancient Ruins Transition Overlap"
+The Overgrowth,The Docks,No,The Docks,No,0,,,None,,Indigo Quarry,"Indigo Quarry - Before First Bridge, Indigo Quarry - After The Bridge, Indigo Quarry - Ash Isles, Indigo Quarry - Ancient Ruins Transition Overlap, Indigo Quarry - Whole"
 The Ranch,The Docks,No,The Docks,No,0,,,Obscure Locations,,Moss Blanket,"Moss Blanket - Main, Moss Blanket - Mushroom Island, Moss Blanket - Hunter's Domain"
 Dry Reef - Main,The Docks,No,The Docks,No,0,,,None,,Ancient Ruins,"Ancient Ruins - Main, Ancient Ruins - Teleporter Room, Ancient Ruins Transition"
 The Overgrowth,Ogden's Retreat,No,Ogden's Retreat,No,0,"Boom Plort, Honey Plort, Hunter Plort",Slime Gate - Dry Reef to Moss Blanket,None,,Glass Desert,"Glass Desert - First Half, Glass Desert - Second Half, Glass Desert - That One Island I Need To Name"
@@ -18,6 +18,7 @@ Dry Reef - Beach,Dry Reef - Ring Island,No,Dry Reef,Yes,50,,,None,,,
 Post-Game,Dry Reef - H Vault,Yes,Dry Reef,Yes,50,,,Post-Game,,,
 Post-Game,Dry Reef - H Vault,Yes,Dry Reef,No,0,,,"Post-Game, Easy Skips",,,
 The Slime Sea - Between Grotto and Dry Reef Island 2,Dry Reef - Offshoot,No,Dry Reef,Yes,50,,,None,,,
+Dry Reef - Main,Dry Reef - Offshoot,No,Dry Reef,Yes,50,,,None,,,
 Dry Reef - Main,Dry Reef - Offshoot,No,Dry Reef,No,0,,,Precise Movement,,,
 The Grotto,The Slime Sea - That One Platform I Refused To Put As A Region Until Now,No,NONE,No,0,,,None,,,
 The Slime Sea - Between Grotto and Dry Reef Island 1,The Slime Sea - That One Platform I Refused To Put As A Region Until Now,No,NONE,No,0,,,"Precise Movement, Dangerous Skips",,,
@@ -40,6 +41,10 @@ Indigo Quarry - After The Bridge,Indigo Quarry - Ancient Ruins Transition Overla
 Ancient Ruins Transition,Indigo Quarry - Ancient Ruins Transition Overlap,Yes,"Indigo Quarry, Ancient Ruins Transition",No,0,,,None,,,
 Post-Game,Indigo Quarry - H Vault,Yes,Indigo Quarry,Yes,50,,,Post-Game,,,
 Post-Game,Indigo Quarry - H Vault,Yes,Indigo Quarry,No,0,,,"Precise Movement, Post-Game",,,
+Indigo Quarry - Before First Bridge,Indigo Quarry - Whole,No,Indigo Quarry,No,0,,,None,,,
+Indigo Quarry - After The Bridge,Indigo Quarry - Whole,No,Indigo Quarry,No,0,,,None,,,
+Indigo Quarry - Ash Isles,Indigo Quarry - Whole,No,Indigo Quarry,No,0,,,None,,,
+Indigo Quarry - Ancient Ruins Transition Overlap,Indigo Quarry - Whole,No,Indigo Quarry,No,0,,,None,,,
 Dry Reef - Main,Moss Blanket - Main,Yes,Moss Blanket,No,0,,,None,,,
 Dry Reef - Main,Moss Blanket - Main,No,Moss Blanket,Yes,100,,,Easy Skips,,,
 Moss Blanket - Main,Moss Blanket - Mushroom Island,No,Moss Blanket,Yes,100,,,None,,,

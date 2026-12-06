@@ -98,11 +98,11 @@ public readonly struct GordoRowData(DataArray param)
     [Mark] public readonly string Id = param;
     [Mark] public readonly string Name = param;
     [Mark] public readonly string Area = param;
-    [Mark] public readonly string Contents = param;
     [Mark] public readonly string TeleporterLocation = param;
-    [Mark] public readonly string JetpackRequirement = param;
-    [Mark] public readonly string FavoriteFood = param;
-    public string GetText => $"{Id};{Name};Favorite: {FavoriteFood}";
+    [Mark] public readonly string LocationType = param;
+    [Mark] public readonly bool NeedsJetpack = param;
+    [Mark] public readonly bool MinEnergyRequirement = param;
+    [Mark] public readonly string SkipLogic = param;
 }
 
 public readonly struct UpgradeRowData(DataArray param)
@@ -158,7 +158,7 @@ public readonly struct GadgetRowData(DataArray param)
     [Mark] public readonly int ShopPrice = param;
     [Mark] public readonly int Corp7ZeeLevel = param;
     [Mark] public readonly string TreasurePodId = param;
-    [Mark] public readonly string RegionUnlock = param;
+    [Mark] public readonly string Region = param;
     [Mark] public readonly string SlimeGate = param;
     [Mark] public readonly string DLC = param;
     [Mark] public readonly string Blueprint = param;
@@ -170,8 +170,6 @@ public readonly struct GadgetRowData(DataArray param)
         {
             case GadgetUnlockType.TreasurePod: logic.Add($"({podIdToPodRules[TreasurePodId]})"); break;
             case GadgetUnlockType.Corp7Zee: logic.Add($"7zee[{Corp7ZeeLevel}]"); break;
-            case GadgetUnlockType.RegionUnlock
-                when RegionUnlock.Trim() is not "": logic.Add($"region[\"{RegionUnlock}\"]"); break;
         }
         if (SlimeGate.Trim() is not "") logic.Add($"gate[\"{SlimeGate}\"]");
         return string.Join(" and ", logic);

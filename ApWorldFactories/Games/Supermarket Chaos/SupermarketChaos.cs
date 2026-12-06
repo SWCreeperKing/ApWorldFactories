@@ -94,7 +94,7 @@ public class SupermarketChaos : BuildData
                    .AddCode(
                         new IfFactory("options.map_9k")
                            .AddCode($"item_list = [*item_list, {string.Join(',', Map9KCats.Select(s => $"\"{s}\""))}]")
-                    ).AddCode("world.starting_item = random.choice(item_list)")
+                    ).AddCode($"world.starting_item = {method.Random.Choice("item_list")}")
             );
     }
 

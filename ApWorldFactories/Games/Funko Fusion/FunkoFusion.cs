@@ -59,13 +59,12 @@ public class FunkoFusion : BuildData
            .AddOption(
                 "Goal Crowns", "How many Gold Crowns needed to goal", new Range(CrownCount, CrownCount / 2, CrownCount)
             )
-           .AddCheckOptions(method =>
-                method
-                   .AddCode("world.starting_world = random.choice(list(world_level_map.keys()))")
-                   .AddCode("world.starting_level = random.choice(world_level_map[world.starting_world])")
-                   .AddCode("world.starting_character = random.choice(important_characters_list)")
-                   .AddCode("world.starting_filler_character = random.choice(blah_characters_list)")
-                   .CreateMinimalCatch()
+           .AddCheckOptions(m =>
+                m.AddCode($"world.starting_world = {m.Random.Choice("list(world_level_map.keys())")}")
+                 .AddCode($"world.starting_level = {m.Random.Choice("world_level_map[world.starting_world]")}")
+                 .AddCode($"world.starting_character = {m.Random.Choice("important_characters_list")}")
+                 .AddCode($"world.starting_filler_character = {m.Random.Choice("blah_characters_list")}")
+                 .CreateMinimalCatch()
             );
     }
 

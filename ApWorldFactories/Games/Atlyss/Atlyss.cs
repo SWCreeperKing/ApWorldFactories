@@ -256,23 +256,23 @@ public class Atlyss : BuildData
                 ]
             )
            .AddItem("Progressive Portal", Progression)
-           .AddCreateItems(factory =>
-                factory
+           .AddCreateItems(m =>
+                m
                    .AddCode("random = world.random")
                    .CreateItemsFromMapCountGenCode("any_progressives")
-                   .AddCode(addFighter(factory))
-                   .AddCode(addMystic(factory))
-                   .AddCode(addBandit(factory))
+                   .AddCode(addFighter(m))
+                   .AddCode(addMystic(m))
+                   .AddCode(addBandit(m))
                    .ForEachOf(
                         KindsOfItems,
-                        item => factory.CreateItemsFromMapCountGenCode($"item_counts_{item.ToLowerInvariant()}")
+                        item => m.CreateItemsFromMapCountGenCode($"item_counts_{item.ToLowerInvariant()}")
                     )
                    .AddCode(
                         new IfFactory("options.random_portals")
-                           .AddCode(factory.Raw_CreateItemsFromList("portals"))
+                           .AddCode(m.Raw_CreateItemsFromList("portals"))
                            .SetElse(
                                 new CodeBlockFactory().AddCode(
-                                    factory.Raw_CreateItemsFromCountGenCode(
+                                    m.Raw_CreateItemsFromCountGenCode(
                                         $"{LocationLevelData.Max(data => data.ProgressivePortalCount)}",
                                         "Progressive Portal"
                                     )
@@ -281,7 +281,7 @@ public class Atlyss : BuildData
                     )
                    .AddCode("filler_items = [key for key, value in filler_weights.items()]")
                    .AddCode("filler_weightings = [value for key, value in filler_weights.items()]")
-                   .FillRemainingWithItem("random.choices(filler_items, filler_weightings)[0]", false)
+                   .FillRemainingWithItem($"{m.Random.Choices("filler_items", "filler_weightings")}[0]", false)
             );
 
         WriteData("progressiveItemMap", progressiveItemMap.Select(s => s.Trim('"')));

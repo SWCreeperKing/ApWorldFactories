@@ -29,7 +29,7 @@ public class ShelveThePotions : BuildData
     {
         options_fact.AddCheckOptions(method =>
             method
-               .AddCode("items = random.sample(random_starting_config, k=2)")
+               .AddCode($"items = {method.Random.Sample("random_starting_config", "2")}")
                .AddCode("world.starting_color = items[0][0]")
                .AddCode("world.starting_puzzle = items[0][1]")
                .AddCode("world.starting_color2 = items[1][0]")

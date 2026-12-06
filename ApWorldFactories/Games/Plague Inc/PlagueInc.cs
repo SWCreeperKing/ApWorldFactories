@@ -117,20 +117,19 @@ public class PlagueInc : BuildData
                    .AddCode(new Variable("dif_count", "len(difs)"))
                    .AddCode(new Variable("disease_count", "len(diseases)"))
                    .AddCode(
-                        new IfFactory("dif_count < 1").AddCode(
-                                                           "raise_yaml_error(world.player, \"You must have at least 1 difficulty enabled\")"
-                                                       )
-                                                      .SetElse(
-                                                           new CodeBlockFactory().AddCode(
-                                                               "world.starting_diff = random.choice(difs).display_name.replace(\" Difficulty\", \"\")"
-                                                           )
-                                                       )
+                        new IfFactory("dif_count < 1")
+                           .AddCode("raise_yaml_error(world.player, \"You must have at least 1 difficulty enabled\")")
+                           .SetElse(
+                                new CodeBlockFactory().AddCode(
+                                    $"world.starting_diff = {method.Random.Choice("difs")}.display_name.replace(\" Difficulty\", \"\")"
+                                )
+                            )
                     ).AddCode(
                         new IfFactory("disease_count < 1").AddCode(
                             "raise_yaml_error(world.player, \"You must have at least 1 disease enabled\")"
                         ).SetElse(
                             new CodeBlockFactory()
-                               .AddCode("world.starting_disease = random.choice(diseases).display_name")
+                               .AddCode($"world.starting_disease = {method.Random.Choice("diseases")}.display_name")
                         )
                     ).AddCode("world.victories_needed = dif_count * disease_count");
             }
