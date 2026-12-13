@@ -65,7 +65,7 @@ public abstract class LogicSector<TSector, TData, TIdentifierType>(TData thisDat
     }
 }
 
-public interface ILogicSectorDataType<out TIdentifierType, TDataType> where TIdentifierType : notnull
+public interface ILogicSectorDataType<out TIdentifierType, in TDataType> where TIdentifierType : notnull
 {
     public TIdentifierType GetIdentifier();
     public bool IsMatch(TDataType matchAgainst);
