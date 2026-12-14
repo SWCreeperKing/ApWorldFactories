@@ -25,7 +25,7 @@ Broken Planet Beyond Tar,Inner Lab,MotherPlanet_01 - Tower,Norbert's Items,FALSE
 Inner Lab,Norbert's Home,MotherPlanet_03 - HollowInterior,,FALSE,FALSE,,,,,,,,,Stellar Map,Workshop,Metal,,FALSE,FALSE,,CorruptedPlant_03
 Norbert's Home,Norbert's Room,MotherPlanet_05 - HollowRoom,,FALSE,FALSE,,,,,,,,,Pump and Hatch,Workshop,Metal,,FALSE,FALSE,,PurplePlant
 Broken Planet Beyond Tar,Broken Planet Core,MotherPlanet_04 - Core,,FALSE,FALSE,,,,,,,,,Pump,Workshop,Metal,,FALSE,FALSE,,RedPlant
-Workshop,Credits,Ending_Credits,"Tar Absorbtion, Norbert's Items, Memory Scanner",FALSE,FALSE,,,,,,,,,Books,Workshop,Paper,,FALSE,FALSE,,Hollow - PlanetMother Plant
+Workshop,Credits,Ending_Credits,"Tar Absorbtion, Norbert's Items, Memory Scanner, Essence Pump",FALSE,FALSE,,,,,,,,,Books,Workshop,Paper,,FALSE,FALSE,,Hollow - PlanetMother Plant
 ,,,,,,,,,,,,,,Kitchenette,Workshop,Metal,,FALSE,FALSE,,Cactus_02
 ,,,,,,,,,,,,,,Bread,Workshop,Vegetable,,FALSE,FALSE,,PalmTree
 ,,,,,,,,,,,,,Salt & Pepper,Salt&Pepper,Workshop,Glass,,FALSE,FALSE,,
@@ -221,7 +221,7 @@ Workshop,Credits,Ending_Credits,"Tar Absorbtion, Norbert's Items, Memory Scanner
 ,,,,,,,,,,,,,Exhaust,Swamp_Exhaust,Marsh of Darkness Beyond Tar,Metal,,FALSE,FALSE,,
 ,,,,,,,,,,,,,,Cart,Marsh of Darkness Beyond Tar,Metal,,FALSE,FALSE,,
 ,,,,,,,,,,,,,Corrupted Plant (3),CorruptedPlant_03,Marsh of Darkness Beyond Tar,Leaf,,FALSE,FALSE,,
-,,,,,,,,,,,,,Wall,Swamp_Wall01,Marsh of Darkness Beyond Tar,Metal,,FALSE,FALSE,,
+,,,,,,,,,,,,,Wall,Swamp_Wall01,Marsh of Darkness Main,Metal,,FALSE,FALSE,,
 ,,,,,,,,,,,,,Norbert's Backpack,Hollow's Backpack,Broken Planet Beyond Tar,Metal,,FALSE,TRUE,,
 ,,,,,,,,,,,,,Computer,MoPla_Computer01,Broken Planet Beyond Tar,Energy,,FALSE,FALSE,,
 ,,,,,,,,,,,,,Sign (4),MoPla Sign 4,Broken Planet Beyond Tar,Energy,,FALSE,FALSE,,
@@ -282,6 +282,6 @@ Workshop,Credits,Ending_Credits,"Tar Absorbtion, Norbert's Items, Memory Scanner
 ,,,,,,,,,,,,,,Goudron Extractor,Marsh of Darkness Beyond Tar,Memory,Memory Scanner,FALSE,FALSE,,
 ,,,,,,,,,,,,,Curved Wall,MoPla_CurvedWall,Broken Planet Beyond Tar,Metal,,FALSE,FALSE,,
 ,,,,,,,,,,,,,Alien Object,AlienObject,Mysterious Ecosystem Back,Glass,,FALSE,FALSE,,
-,,,,,,,,,,,,,,Motherplanet Goudron,Broken Planet Tower,Tar,Tar Absorbtion,FALSE,FALSE,,
-,,,,,,,,,,,,,,Abigail Goudron,Mysterious Ecosystem Back,Tar,Tar Absorbtion,FALSE,FALSE,,
-,,,,,,,,,,,,,,Swamp Goudron,Marsh of Darkness Beyond Tar,Tar,,FALSE,FALSE,,
+,,,,,,,,,,,,,,Motherplanet Goudron,Broken Planet Tower,Tar,,FALSE,FALSE,,
+,,,,,,,,,,,,,,Abigail Goudron,Mysterious Ecosystem Back,Tar,,FALSE,FALSE,,
+,,,,,,,,,,,,,,Swamp Goudron,Marsh of Darkness Main,Tar,,FALSE,FALSE,,
