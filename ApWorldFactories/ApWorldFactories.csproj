@@ -10,6 +10,7 @@
     <ItemGroup>
       <Folder Include="Input\DinoBones Tidy Up the Museum\" />
       <Folder Include="Input\Haiku\" />
+      <Folder Include="Input\Museologist Tidy Up the Museum\" />
       <Folder Include="Input\Vampire Survivors\" />
       <Folder Include="Output\Atlyss\" />
       <Folder Include="Output\Graph Output\" />
