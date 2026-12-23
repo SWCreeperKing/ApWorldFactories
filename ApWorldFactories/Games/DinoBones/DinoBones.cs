@@ -53,11 +53,7 @@ public class DinoBones : BuildData
                 "crates", ItemFactory.ItemClassification.Progression, list: [.. CrateNumbers.Select(i => $"Crate {i}")]
             )
            .AddItem("Dust", ItemFactory.ItemClassification.Filler)
-           .AddCreateItems(method =>
-                method.CreateItemsFromList("crates")
-                      .BalanceLocalFill()
-                      .FillRemainingWithItem("Dust")
-            );
+           .AddCreateItems(method => method.CreateItemsFromList("crates").FillRemainingWithItem("Dust"));
     }
 
     public override void Rules(RuleFactory rule_fact)
@@ -85,7 +81,7 @@ public class DinoBones : BuildData
                     string.Join(" and ", CrateNumbers.Select(i => $"crate[{i}]"))
                 )
             )
-           .UsePreFill(method => method.CreateLocalFill())
+           .UsePreFill(method => method.CreateLocalFill(false))
            .UseFillSlotData(
                 new Dictionary<string, string> { ["uuid"] = "str(shuffled)" },
                 method => method.CreateUniqueId()

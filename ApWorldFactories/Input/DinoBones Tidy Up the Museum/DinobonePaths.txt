@@ -279,6 +279,794 @@ Kutular/Yığın_1/PF_Crate_03|Pachycephalosaurus|Truncus|Vertebra dorsalis 11
 Kutular/Yığın_1/PF_Crate_03|Pachycephalosaurus|Truncus|Vertebra dorsalis 4
 Kutular/Yığın_1/PF_Crate_03|Pachycephalosaurus|Truncus|Vertebra dorsalis 7
 Kutular/Yığın_1/PF_Crate_03|Pachycephalosaurus|Truncus|Vertebra dorsalis 8
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis dextra 1
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis dextra 2
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis dextra 3
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis dextra 4
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis dextra 5
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis dextra 6
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis dextra 7
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis dextra 8
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis sinistra 1
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis sinistra 2
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis sinistra 3
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis sinistra 4
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis sinistra 5
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis sinistra 6
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis sinistra 7
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Costa caudalis sinistra 8
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 1
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 10
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 11
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 12
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 13
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 14
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 15
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 16
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 17
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 18
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 19
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 2
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 3
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 4
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 5
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 6
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 7
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 8
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Cauda|Vertebra caudalis 9
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Femur dextrum
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Femur sinistrum
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Fibula dextra
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Fibula sinistra
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Metatarsale dextrum - Digitus 1
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Metatarsale dextrum - Digitus 2
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Metatarsale dextrum - Digitus 3
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Metatarsale sinistrum - Digitus 1
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Metatarsale sinistrum - Digitus 2
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Metatarsale sinistrum - Digitus 3
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 1
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 2
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 3
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 4
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 5
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 6
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 1
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 2
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 3
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 4
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 5
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 6
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 1
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 1
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Tibia dextra
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Membrum posterius|Tibia sinistra
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 21
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 22
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 21
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 22
+Kutular/Yığın_10/PF_Crate_29|Ichthyosaurus communis|Truncus|Vertebra dorsalis 33
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Cranium
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 1
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 10
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 11
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 12
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 13
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 14
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 15
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 16
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 17
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 18
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 19
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 2
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 20
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 21
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 22
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 23
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 24
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 25
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 26
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 27
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 28
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 29
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 3
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 30
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 31
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 32
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 33
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 34
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 35
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 36
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 37
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 38
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 39
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 4
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 40
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 41
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 42
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 43
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 44
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 45
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 46
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 47
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 48
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 49
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 5
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 50
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 51
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 52
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 53
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 54
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 55
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 56
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 57
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 58
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 59
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 6
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 60
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 61
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 62
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 63
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 64
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 65
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 66
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 67
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 68
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 69
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 7
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 70
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 71
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 72
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 73
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 74
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 75
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 76
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 77
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 78
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 79
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 8
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 80
+Kutular/Yığın_10/PF_Crate_29|Mosasaurus hoffmannii|Cranium|Dens 9
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Cervix|Atlas
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Cervix|Axis
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Cervix|Vertebra cervicalis 3
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Pelvis|Ilium dextrum
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Pelvis|Ilium sinistrum
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Pelvis|Ischium dextrum
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Pelvis|Ischium sinistrum
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Pelvis|Os pubis dextrum
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Pelvis|Os pubis sinistrum
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 1
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 10
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 18
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 19
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 2
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 20
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 1
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 18
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 19
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 20
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 3
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 1
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 11
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 12
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 13
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 14
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 15
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 16
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 17
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 18
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 19
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 2
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 20
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 21
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 22
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 23
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 24
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 25
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 26
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 27
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 28
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 29
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 3
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 30
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 31
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 32
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 34
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 35
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 36
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 37
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 38
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 39
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 4
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 40
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 41
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 42
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 43
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 5
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 6
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 7
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 8
+Kutular/Yığın_10/PF_Crate_33|Ichthyosaurus communis|Truncus|Vertebra dorsalis 9
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 11
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 14
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 20
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 23
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 24
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 25
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 26
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 35
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 36
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 38
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 41
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 42
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 44
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 46
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 50
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 53
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 54
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 56
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 57
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 58
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 60
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 61
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 63
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 68
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 75
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 77
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 84
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 9
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cervix|Atlas
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 1
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 3
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 5
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 5
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 6
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cranium|Os quadratum dextrum
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Cranium|Os quadratum sinistrum
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Membrum anterius|Scapula sinistra
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Membrum posterius|Os tarsale sinistrum
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Membrum posterius|Talus sinister
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Membrum posterius|Tibia sinistra
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Pelvis|Os pubis dextrum
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 17
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 19
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 21
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 9
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 11
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 13
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 15
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 17
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 20
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 21
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 9
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 1
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 10
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 9
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 1
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 10
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 9
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Sternum
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 13
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 16
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 19
+Kutular/Yığın_10/PF_Crate_33|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Cranium|Mandibula
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Humerus dexter
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Humerus sinister
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Metacarpale dextrum - Digitus 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Metacarpale dextrum - Digitus 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Metacarpale dextrum - Digitus 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Metacarpale dextrum - Digitus 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Metacarpale sinistrum - Digitus 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Metacarpale sinistrum - Digitus 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Metacarpale sinistrum - Digitus 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Metacarpale sinistrum - Digitus 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os antebrachii dextrum
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os antebrachii sinistrum
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 7
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 8
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 9
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 7
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 8
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 9
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 1
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 2
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 3
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 4
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 5
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 6
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Radius dexter
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Radius sinister
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Ulna dextra
+Kutular/Yığın_10/PF_Crate_34|Ichthyosaurus communis|Membrum anterius|Ulna sinistra
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 16
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 17
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 22
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 29
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 37
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 55
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 6
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 7
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 71
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 73
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cervix|Axis
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 6
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Cervix|Vertebra cervicalis 3
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Membrum anterius|Coracoideum dextrum
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Membrum anterius|Coracoideum sinistrum
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Membrum posterius|Calcaneus sinister
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Membrum posterius|Femur dextrum
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Pelvis|Ilium sinistrum
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Pelvis|Ischium sinistrum
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 1
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 13
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 3
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 6
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 12
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 19
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 3
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 4
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 7
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 3
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 6
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 7
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 8
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 6
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 7
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 12
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 18
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 2
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 20
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 21
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 8
+Kutular/Yığın_10/PF_Crate_34|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 9
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 13
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 15
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Cranium|Mandibula sinistra
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Humerus dexter
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Humerus sinister
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 6
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 7
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 8
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 9
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 10
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 6
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 7
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 8
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 9
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 10
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 6
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 7
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 8
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 9
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 10
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 11
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 6
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 7
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 8
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 9
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 5 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 5 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 5 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 5 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 6
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 7
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 8
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 9
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 10
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 6
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 7
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 8
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 9
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 10
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 6
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 7
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 8
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 9
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 10
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 11
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 5
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 6
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 7
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 8
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 9
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 1
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 2
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 3
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 4
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Radius dexter
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Radius sinister
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Ulna dextra
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum anterius|Ulna sinistra
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Membrum posterius|Tibia dextra
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 10
+Kutular/Yığın_11/PF_Crate_30|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 11
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 5
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 7
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 9
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 11
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 12
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 15
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 29
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Pelvis|Ischium sinistrum
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 10
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 6
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 8
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 11
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 13
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 8
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 9
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Gastralium 1
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 15
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 18
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 25
+Kutular/Yığın_11/PF_Crate_30|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 10
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 12
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 33
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 8
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cervix|Vertebra cervicalis 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cervix|Vertebra cervicalis 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Cranium|Mandibula dextra
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Femur sinistrum
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Fibula sinistra
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 6
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 6
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 7
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 6
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 7
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 6
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 6
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 6
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 7
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 6
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 7
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 6
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 3
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Membrum posterius|Talus dexter
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 4
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 7
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 2
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 8
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 5
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 8
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 1
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 14
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 15
+Kutular/Yığın_11/PF_Crate_31|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 7
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 12
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 13
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 14
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 15
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 16
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 17
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 18
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 10
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 13
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 16
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 18
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 19
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 20
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 21
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 22
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 23
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 24
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 25
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 26
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 7
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 8
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 9
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Pelvis|Vertebra sacralis 1
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 15
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 16
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 17
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 5
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 7
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 15
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 16
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 17
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 18
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 4
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 5
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Vertebra cervicodorsalis 1
+Kutular/Yığın_11/PF_Crate_31|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 1
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 18
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 19
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 21
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 27
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 28
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 3
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 30
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 31
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 32
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 34
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 39
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 40
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 43
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 45
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 47
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 48
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 49
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 5
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 51
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 52
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 59
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 62
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 64
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 65
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 66
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 67
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 69
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 70
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 72
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 74
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 76
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 78
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 79
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 80
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 81
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 82
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 83
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cauda|Vertebra caudalis 85
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 2
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 4
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 1
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 2
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 3
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 4
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Cervix|Vertebra cervicalis 6
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Membrum anterius|Scapula dextra
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Membrum posterius|Calcaneus dexter
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Membrum posterius|Fibula dextra
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Membrum posterius|Os tarsale dextrum
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Pelvis|Ilium dextrum
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Pelvis|Ischium dextrum
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Pelvis|Os pubis sinistrum
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 10
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 11
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 12
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 14
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 15
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 16
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 18
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 2
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 20
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 5
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 8
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 10
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 14
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 16
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 18
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 6
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 2
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 4
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 5
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 2
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 3
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 4
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Elementum sternale medianum
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 17
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 3
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 5
+Kutular/Yığın_11/PF_Crate_32|Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 6
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 19
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 20
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 21
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cauda|Vertebrae caudales terminales
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cervix|Atlas
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cervix|Axis
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 3
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 4
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 5
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 6
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Cranium|Cranium
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Membrum posterius|Femur sinistrum
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Pelvis|Costa sacralis dextra 1
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Pelvis|Costa sacralis dextra 2
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Pelvis|Costa sacralis dextra 3
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Pelvis|Costa sacralis sinistra 1
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Pelvis|Costa sacralis sinistra 2
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Pelvis|Costa sacralis sinistra 3
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 1
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 18
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 19
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 2
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 20
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 21
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 22
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 23
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 24
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 25
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 26
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 27
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 3
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 4
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 1
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 19
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 2
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 20
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 21
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 22
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 23
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 24
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 25
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 26
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 27
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 3
+Kutular/Yığın_11/PF_Crate_32|Plesiosaurus dolichodeirus|Truncus|Elementum sternale medianum
 Kutular/Yığın_2/PF_Crate_10|Spinosaurus aegyptiacus|Cervix|Vertebra cervicalis et costae cervicales 3
 Kutular/Yığın_2/PF_Crate_10|Spinosaurus aegyptiacus|Cervix|Vertebra cervicalis et costae cervicales 4
 Kutular/Yığın_2/PF_Crate_10|Spinosaurus aegyptiacus|Cervix|Vertebra cervicalis et costae cervicales 5
@@ -1920,3 +2708,280 @@ Kutular/Yığın_8/PF_Crate_28|Spinosaurus aegyptiacus|Truncus|Gastralium sinist
 Kutular/Yığın_8/PF_Crate_28|Spinosaurus aegyptiacus|Truncus|Gastralium sinistrum 8
 Kutular/Yığın_8/PF_Crate_28|Spinosaurus aegyptiacus|Truncus|Processus spinosus 3
 Kutular/Yığın_8/PF_Crate_28|Spinosaurus aegyptiacus|Truncus|Vertebra dorsalis 12
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Membrum anterius|Coracoideum sinistrum
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Membrum anterius|Scapula dextra
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 11
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 12
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 14
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 15
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 16
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 17
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 4
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 11
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 12
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 13
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 15
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 17
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 4
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 6
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 8
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 9
+Kutular/Yığın_9/PF_Crate_35|Ichthyosaurus communis|Truncus|Vertebra dorsalis 10
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 11
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Coracoideum dextrum
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Humerus dexter
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Humerus sinister
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 7
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 8
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 9
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 7
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 8
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 9
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 1 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 1 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 1 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 7
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 7
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 7
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 8
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 7
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 7
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 1
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 4
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 7
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 8
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Radius dexter
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Radius sinister
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Scapula dextra
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Scapula sinistra
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Ulna dextra
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum anterius|Ulna sinistra
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Membrum posterius|Femur dextrum
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Pelvis|Ilium dextrum
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Pelvis|Os pubis dextrum
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Pelvis|Vertebra sacralis 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Pelvis|Vertebra sacralis 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 13
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 12
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Gastralium 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Gastralium 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Gastralium 5
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 10
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 11
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 16
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 19
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 2
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 20
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 21
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 22
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 26
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 3
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 6
+Kutular/Yığın_9/PF_Crate_35|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 7
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Cauda|Vertebrae caudales terminales
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Cranium|Cranium
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Membrum anterius|Claviculae
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Membrum anterius|Coracoideum dextrum
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Membrum anterius|Interclavicula
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Membrum anterius|Scapula sinistra
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 13
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 3
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 5
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 6
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 7
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 8
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis dextra 9
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 10
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 14
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 16
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 2
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 5
+Kutular/Yığın_9/PF_Crate_36|Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 7
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 10
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 8
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 14
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 17
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 27
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 28
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Cranium|Mandibula
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum anterius|Coracoideum sinistrum
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum anterius|Interclavicula
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Fibula dextra
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Fibula sinistra
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 7
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 8
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 7
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 8
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 1
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 2
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 3
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 5
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Tibia dextra
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Membrum posterius|Tibia sinistra
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Pelvis|Ilium sinistrum
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Pelvis|Ischium dextrum
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Pelvis|Os pubis sinistrum
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 11
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 12
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 14
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 9
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 10
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 14
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 7
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Gastralium 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Gastralium 6
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 12
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 13
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 14
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 17
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 23
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 24
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 27
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 4
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 8
+Kutular/Yığın_9/PF_Crate_36|Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 9

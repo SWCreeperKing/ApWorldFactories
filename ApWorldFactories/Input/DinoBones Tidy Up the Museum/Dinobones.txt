@@ -134,6 +134,254 @@ Brachiosaurus altithorax|Truncus|Vertebra dorsalis 6
 Brachiosaurus altithorax|Truncus|Vertebra dorsalis 7
 Brachiosaurus altithorax|Truncus|Vertebra dorsalis 8
 Brachiosaurus altithorax|Truncus|Vertebra dorsalis 9
+Ichthyosaurus communis|Cauda|Costa caudalis dextra 1
+Ichthyosaurus communis|Cauda|Costa caudalis dextra 2
+Ichthyosaurus communis|Cauda|Costa caudalis dextra 3
+Ichthyosaurus communis|Cauda|Costa caudalis dextra 4
+Ichthyosaurus communis|Cauda|Costa caudalis dextra 5
+Ichthyosaurus communis|Cauda|Costa caudalis dextra 6
+Ichthyosaurus communis|Cauda|Costa caudalis dextra 7
+Ichthyosaurus communis|Cauda|Costa caudalis dextra 8
+Ichthyosaurus communis|Cauda|Costa caudalis sinistra 1
+Ichthyosaurus communis|Cauda|Costa caudalis sinistra 2
+Ichthyosaurus communis|Cauda|Costa caudalis sinistra 3
+Ichthyosaurus communis|Cauda|Costa caudalis sinistra 4
+Ichthyosaurus communis|Cauda|Costa caudalis sinistra 5
+Ichthyosaurus communis|Cauda|Costa caudalis sinistra 6
+Ichthyosaurus communis|Cauda|Costa caudalis sinistra 7
+Ichthyosaurus communis|Cauda|Costa caudalis sinistra 8
+Ichthyosaurus communis|Cauda|Vertebra caudalis 1
+Ichthyosaurus communis|Cauda|Vertebra caudalis 10
+Ichthyosaurus communis|Cauda|Vertebra caudalis 11
+Ichthyosaurus communis|Cauda|Vertebra caudalis 12
+Ichthyosaurus communis|Cauda|Vertebra caudalis 13
+Ichthyosaurus communis|Cauda|Vertebra caudalis 14
+Ichthyosaurus communis|Cauda|Vertebra caudalis 15
+Ichthyosaurus communis|Cauda|Vertebra caudalis 16
+Ichthyosaurus communis|Cauda|Vertebra caudalis 17
+Ichthyosaurus communis|Cauda|Vertebra caudalis 18
+Ichthyosaurus communis|Cauda|Vertebra caudalis 19
+Ichthyosaurus communis|Cauda|Vertebra caudalis 2
+Ichthyosaurus communis|Cauda|Vertebra caudalis 3
+Ichthyosaurus communis|Cauda|Vertebra caudalis 4
+Ichthyosaurus communis|Cauda|Vertebra caudalis 5
+Ichthyosaurus communis|Cauda|Vertebra caudalis 6
+Ichthyosaurus communis|Cauda|Vertebra caudalis 7
+Ichthyosaurus communis|Cauda|Vertebra caudalis 8
+Ichthyosaurus communis|Cauda|Vertebra caudalis 9
+Ichthyosaurus communis|Cauda|Vertebrae caudales terminales
+Ichthyosaurus communis|Cervix|Atlas
+Ichthyosaurus communis|Cervix|Axis
+Ichthyosaurus communis|Cervix|Vertebra cervicalis 3
+Ichthyosaurus communis|Cranium|Cranium
+Ichthyosaurus communis|Cranium|Mandibula
+Ichthyosaurus communis|Membrum anterius|Claviculae
+Ichthyosaurus communis|Membrum anterius|Coracoideum dextrum
+Ichthyosaurus communis|Membrum anterius|Coracoideum sinistrum
+Ichthyosaurus communis|Membrum anterius|Humerus dexter
+Ichthyosaurus communis|Membrum anterius|Humerus sinister
+Ichthyosaurus communis|Membrum anterius|Interclavicula
+Ichthyosaurus communis|Membrum anterius|Metacarpale dextrum - Digitus 1
+Ichthyosaurus communis|Membrum anterius|Metacarpale dextrum - Digitus 2
+Ichthyosaurus communis|Membrum anterius|Metacarpale dextrum - Digitus 3
+Ichthyosaurus communis|Membrum anterius|Metacarpale dextrum - Digitus 4
+Ichthyosaurus communis|Membrum anterius|Metacarpale sinistrum - Digitus 1
+Ichthyosaurus communis|Membrum anterius|Metacarpale sinistrum - Digitus 2
+Ichthyosaurus communis|Membrum anterius|Metacarpale sinistrum - Digitus 3
+Ichthyosaurus communis|Membrum anterius|Metacarpale sinistrum - Digitus 4
+Ichthyosaurus communis|Membrum anterius|Os antebrachii dextrum
+Ichthyosaurus communis|Membrum anterius|Os antebrachii sinistrum
+Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 1
+Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 2
+Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 3
+Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 4
+Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 5
+Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 6
+Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 7
+Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 8
+Ichthyosaurus communis|Membrum anterius|Os carpale dextrum 9
+Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 1
+Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 2
+Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 3
+Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 4
+Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 5
+Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 6
+Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 7
+Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 8
+Ichthyosaurus communis|Membrum anterius|Os carpale sinistrum 9
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 1
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 2
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 3
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 4
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 5
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 1 - 6
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 1
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 2
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 3
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 4
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 5
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 2 - 6
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 1
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 2
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 3
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 4
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 5
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 3 - 6
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 1
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 2
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 3
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 4
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 5
+Ichthyosaurus communis|Membrum anterius|Phalanx manus dextra - Digitus 4 - 6
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 1
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 2
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 3
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 4
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 5
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 6
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 1
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 2
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 3
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 4
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 5
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 6
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 1
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 2
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 3
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 4
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 5
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 6
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 1
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 2
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 3
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 4
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 5
+Ichthyosaurus communis|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 6
+Ichthyosaurus communis|Membrum anterius|Radius dexter
+Ichthyosaurus communis|Membrum anterius|Radius sinister
+Ichthyosaurus communis|Membrum anterius|Scapula dextra
+Ichthyosaurus communis|Membrum anterius|Scapula sinistra
+Ichthyosaurus communis|Membrum anterius|Ulna dextra
+Ichthyosaurus communis|Membrum anterius|Ulna sinistra
+Ichthyosaurus communis|Membrum posterius|Femur dextrum
+Ichthyosaurus communis|Membrum posterius|Femur sinistrum
+Ichthyosaurus communis|Membrum posterius|Fibula dextra
+Ichthyosaurus communis|Membrum posterius|Fibula sinistra
+Ichthyosaurus communis|Membrum posterius|Metatarsale dextrum - Digitus 1
+Ichthyosaurus communis|Membrum posterius|Metatarsale dextrum - Digitus 2
+Ichthyosaurus communis|Membrum posterius|Metatarsale dextrum - Digitus 3
+Ichthyosaurus communis|Membrum posterius|Metatarsale sinistrum - Digitus 1
+Ichthyosaurus communis|Membrum posterius|Metatarsale sinistrum - Digitus 2
+Ichthyosaurus communis|Membrum posterius|Metatarsale sinistrum - Digitus 3
+Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 1
+Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 2
+Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 3
+Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 4
+Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 5
+Ichthyosaurus communis|Membrum posterius|Os tarsale dextrum 6
+Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 1
+Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 2
+Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 3
+Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 4
+Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 5
+Ichthyosaurus communis|Membrum posterius|Os tarsale sinistrum 6
+Ichthyosaurus communis|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 1
+Ichthyosaurus communis|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 1
+Ichthyosaurus communis|Membrum posterius|Tibia dextra
+Ichthyosaurus communis|Membrum posterius|Tibia sinistra
+Ichthyosaurus communis|Pelvis|Ilium dextrum
+Ichthyosaurus communis|Pelvis|Ilium sinistrum
+Ichthyosaurus communis|Pelvis|Ischium dextrum
+Ichthyosaurus communis|Pelvis|Ischium sinistrum
+Ichthyosaurus communis|Pelvis|Os pubis dextrum
+Ichthyosaurus communis|Pelvis|Os pubis sinistrum
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 1
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 10
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 11
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 12
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 13
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 14
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 15
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 16
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 17
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 18
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 19
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 2
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 20
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 21
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 22
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 3
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 4
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 5
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 6
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 7
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 8
+Ichthyosaurus communis|Truncus|Costa dorsalis dextra 9
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 1
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 10
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 11
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 12
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 13
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 14
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 15
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 16
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 17
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 18
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 19
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 2
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 20
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 21
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 22
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 3
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 4
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 5
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 6
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 7
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 8
+Ichthyosaurus communis|Truncus|Costa dorsalis sinistra 9
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 1
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 10
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 11
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 12
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 13
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 14
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 15
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 16
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 17
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 18
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 19
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 2
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 20
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 21
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 22
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 23
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 24
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 25
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 26
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 27
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 28
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 29
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 3
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 30
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 31
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 32
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 33
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 34
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 35
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 36
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 37
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 38
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 39
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 4
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 40
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 41
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 42
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 43
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 5
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 6
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 7
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 8
+Ichthyosaurus communis|Truncus|Vertebra dorsalis 9
 Kentrosaurus aethiopicus|Cauda|Arcus haemalis 1
 Kentrosaurus aethiopicus|Cauda|Arcus haemalis 10
 Kentrosaurus aethiopicus|Cauda|Arcus haemalis 11
@@ -556,6 +804,483 @@ Mammuthus primigenius|Truncus|Vertebra thoracica 6
 Mammuthus primigenius|Truncus|Vertebra thoracica 7
 Mammuthus primigenius|Truncus|Vertebra thoracica 8
 Mammuthus primigenius|Truncus|Vertebra thoracica 9
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 1
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 10
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 11
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 12
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 13
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 14
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 15
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 16
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 17
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 18
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 19
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 2
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 20
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 21
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 22
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 23
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 24
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 25
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 26
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 27
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 28
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 29
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 3
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 30
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 31
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 32
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 33
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 34
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 35
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 36
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 37
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 38
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 39
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 4
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 40
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 41
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 42
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 43
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 44
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 45
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 46
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 47
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 48
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 49
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 5
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 50
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 51
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 52
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 53
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 54
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 55
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 56
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 57
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 58
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 59
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 6
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 60
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 61
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 62
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 63
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 64
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 65
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 66
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 67
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 68
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 69
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 7
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 70
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 71
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 72
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 73
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 74
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 75
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 76
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 77
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 78
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 79
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 8
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 80
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 81
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 82
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 83
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 84
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 85
+Mosasaurus hoffmannii|Cauda|Vertebra caudalis 9
+Mosasaurus hoffmannii|Cervix|Atlas
+Mosasaurus hoffmannii|Cervix|Axis
+Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 1
+Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 2
+Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 3
+Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 4
+Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 5
+Mosasaurus hoffmannii|Cervix|Costa cervicalis dextra 6
+Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 1
+Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 2
+Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 3
+Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 4
+Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 5
+Mosasaurus hoffmannii|Cervix|Costa cervicalis sinistra 6
+Mosasaurus hoffmannii|Cervix|Vertebra cervicalis 3
+Mosasaurus hoffmannii|Cervix|Vertebra cervicalis 4
+Mosasaurus hoffmannii|Cervix|Vertebra cervicalis 5
+Mosasaurus hoffmannii|Cervix|Vertebra cervicalis 6
+Mosasaurus hoffmannii|Cranium|Cranium
+Mosasaurus hoffmannii|Cranium|Dens 1
+Mosasaurus hoffmannii|Cranium|Dens 10
+Mosasaurus hoffmannii|Cranium|Dens 11
+Mosasaurus hoffmannii|Cranium|Dens 12
+Mosasaurus hoffmannii|Cranium|Dens 13
+Mosasaurus hoffmannii|Cranium|Dens 14
+Mosasaurus hoffmannii|Cranium|Dens 15
+Mosasaurus hoffmannii|Cranium|Dens 16
+Mosasaurus hoffmannii|Cranium|Dens 17
+Mosasaurus hoffmannii|Cranium|Dens 18
+Mosasaurus hoffmannii|Cranium|Dens 19
+Mosasaurus hoffmannii|Cranium|Dens 2
+Mosasaurus hoffmannii|Cranium|Dens 20
+Mosasaurus hoffmannii|Cranium|Dens 21
+Mosasaurus hoffmannii|Cranium|Dens 22
+Mosasaurus hoffmannii|Cranium|Dens 23
+Mosasaurus hoffmannii|Cranium|Dens 24
+Mosasaurus hoffmannii|Cranium|Dens 25
+Mosasaurus hoffmannii|Cranium|Dens 26
+Mosasaurus hoffmannii|Cranium|Dens 27
+Mosasaurus hoffmannii|Cranium|Dens 28
+Mosasaurus hoffmannii|Cranium|Dens 29
+Mosasaurus hoffmannii|Cranium|Dens 3
+Mosasaurus hoffmannii|Cranium|Dens 30
+Mosasaurus hoffmannii|Cranium|Dens 31
+Mosasaurus hoffmannii|Cranium|Dens 32
+Mosasaurus hoffmannii|Cranium|Dens 33
+Mosasaurus hoffmannii|Cranium|Dens 34
+Mosasaurus hoffmannii|Cranium|Dens 35
+Mosasaurus hoffmannii|Cranium|Dens 36
+Mosasaurus hoffmannii|Cranium|Dens 37
+Mosasaurus hoffmannii|Cranium|Dens 38
+Mosasaurus hoffmannii|Cranium|Dens 39
+Mosasaurus hoffmannii|Cranium|Dens 4
+Mosasaurus hoffmannii|Cranium|Dens 40
+Mosasaurus hoffmannii|Cranium|Dens 41
+Mosasaurus hoffmannii|Cranium|Dens 42
+Mosasaurus hoffmannii|Cranium|Dens 43
+Mosasaurus hoffmannii|Cranium|Dens 44
+Mosasaurus hoffmannii|Cranium|Dens 45
+Mosasaurus hoffmannii|Cranium|Dens 46
+Mosasaurus hoffmannii|Cranium|Dens 47
+Mosasaurus hoffmannii|Cranium|Dens 48
+Mosasaurus hoffmannii|Cranium|Dens 49
+Mosasaurus hoffmannii|Cranium|Dens 5
+Mosasaurus hoffmannii|Cranium|Dens 50
+Mosasaurus hoffmannii|Cranium|Dens 51
+Mosasaurus hoffmannii|Cranium|Dens 52
+Mosasaurus hoffmannii|Cranium|Dens 53
+Mosasaurus hoffmannii|Cranium|Dens 54
+Mosasaurus hoffmannii|Cranium|Dens 55
+Mosasaurus hoffmannii|Cranium|Dens 56
+Mosasaurus hoffmannii|Cranium|Dens 57
+Mosasaurus hoffmannii|Cranium|Dens 58
+Mosasaurus hoffmannii|Cranium|Dens 59
+Mosasaurus hoffmannii|Cranium|Dens 6
+Mosasaurus hoffmannii|Cranium|Dens 60
+Mosasaurus hoffmannii|Cranium|Dens 61
+Mosasaurus hoffmannii|Cranium|Dens 62
+Mosasaurus hoffmannii|Cranium|Dens 63
+Mosasaurus hoffmannii|Cranium|Dens 64
+Mosasaurus hoffmannii|Cranium|Dens 65
+Mosasaurus hoffmannii|Cranium|Dens 66
+Mosasaurus hoffmannii|Cranium|Dens 67
+Mosasaurus hoffmannii|Cranium|Dens 68
+Mosasaurus hoffmannii|Cranium|Dens 69
+Mosasaurus hoffmannii|Cranium|Dens 7
+Mosasaurus hoffmannii|Cranium|Dens 70
+Mosasaurus hoffmannii|Cranium|Dens 71
+Mosasaurus hoffmannii|Cranium|Dens 72
+Mosasaurus hoffmannii|Cranium|Dens 73
+Mosasaurus hoffmannii|Cranium|Dens 74
+Mosasaurus hoffmannii|Cranium|Dens 75
+Mosasaurus hoffmannii|Cranium|Dens 76
+Mosasaurus hoffmannii|Cranium|Dens 77
+Mosasaurus hoffmannii|Cranium|Dens 78
+Mosasaurus hoffmannii|Cranium|Dens 79
+Mosasaurus hoffmannii|Cranium|Dens 8
+Mosasaurus hoffmannii|Cranium|Dens 80
+Mosasaurus hoffmannii|Cranium|Dens 9
+Mosasaurus hoffmannii|Cranium|Mandibula dextra
+Mosasaurus hoffmannii|Cranium|Mandibula sinistra
+Mosasaurus hoffmannii|Cranium|Os quadratum dextrum
+Mosasaurus hoffmannii|Cranium|Os quadratum sinistrum
+Mosasaurus hoffmannii|Membrum anterius|Coracoideum dextrum
+Mosasaurus hoffmannii|Membrum anterius|Coracoideum sinistrum
+Mosasaurus hoffmannii|Membrum anterius|Humerus dexter
+Mosasaurus hoffmannii|Membrum anterius|Humerus sinister
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 1
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 2
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 3
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 4
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale dextrum - Digitus 5
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 1
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 2
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 3
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 4
+Mosasaurus hoffmannii|Membrum anterius|Metacarpale sinistrum - Digitus 5
+Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 1
+Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 2
+Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 3
+Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 4
+Mosasaurus hoffmannii|Membrum anterius|Os carpale dextrum 5
+Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 1
+Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 2
+Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 3
+Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 4
+Mosasaurus hoffmannii|Membrum anterius|Os carpale sinistrum 5
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 4
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 5
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 6
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 7
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 8
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 1 - 9
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 10
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 4
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 5
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 6
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 7
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 8
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 2 - 9
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 10
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 4
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 5
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 6
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 7
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 8
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 3 - 9
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 10
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 11
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 4
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 5
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 6
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 7
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 8
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 4 - 9
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 5 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 5 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 5 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus dextra - Digitus 5 - 4
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 4
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 5
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 6
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 7
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 8
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 9
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 10
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 4
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 5
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 6
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 7
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 8
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 9
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 10
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 4
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 5
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 6
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 7
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 8
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 9
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 10
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 11
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 4
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 5
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 6
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 7
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 8
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 9
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 1
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 2
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 3
+Mosasaurus hoffmannii|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 4
+Mosasaurus hoffmannii|Membrum anterius|Radius dexter
+Mosasaurus hoffmannii|Membrum anterius|Radius sinister
+Mosasaurus hoffmannii|Membrum anterius|Scapula dextra
+Mosasaurus hoffmannii|Membrum anterius|Scapula sinistra
+Mosasaurus hoffmannii|Membrum anterius|Ulna dextra
+Mosasaurus hoffmannii|Membrum anterius|Ulna sinistra
+Mosasaurus hoffmannii|Membrum posterius|Calcaneus dexter
+Mosasaurus hoffmannii|Membrum posterius|Calcaneus sinister
+Mosasaurus hoffmannii|Membrum posterius|Femur dextrum
+Mosasaurus hoffmannii|Membrum posterius|Femur sinistrum
+Mosasaurus hoffmannii|Membrum posterius|Fibula dextra
+Mosasaurus hoffmannii|Membrum posterius|Fibula sinistra
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 1
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 2
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 3
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 4
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale dextrum - Digitus 5
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 1
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 2
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 3
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 4
+Mosasaurus hoffmannii|Membrum posterius|Metatarsale sinistrum - Digitus 5
+Mosasaurus hoffmannii|Membrum posterius|Os tarsale dextrum
+Mosasaurus hoffmannii|Membrum posterius|Os tarsale sinistrum
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 3
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 4
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 5
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 6
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 3
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 4
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 5
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 6
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 7
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 3
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 4
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 5
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 6
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 7
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 3
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 4
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 5
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 6
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 3
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 3
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 4
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 5
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 6
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 3
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 4
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 5
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 6
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 7
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 3
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 4
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 5
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 6
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 7
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 3
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 4
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 5
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 6
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 1
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 2
+Mosasaurus hoffmannii|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 3
+Mosasaurus hoffmannii|Membrum posterius|Talus dexter
+Mosasaurus hoffmannii|Membrum posterius|Talus sinister
+Mosasaurus hoffmannii|Membrum posterius|Tibia dextra
+Mosasaurus hoffmannii|Membrum posterius|Tibia sinistra
+Mosasaurus hoffmannii|Pelvis|Ilium dextrum
+Mosasaurus hoffmannii|Pelvis|Ilium sinistrum
+Mosasaurus hoffmannii|Pelvis|Ischium dextrum
+Mosasaurus hoffmannii|Pelvis|Ischium sinistrum
+Mosasaurus hoffmannii|Pelvis|Os pubis dextrum
+Mosasaurus hoffmannii|Pelvis|Os pubis sinistrum
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 1
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 10
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 11
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 12
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 13
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 14
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 15
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 16
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 17
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 18
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 19
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 2
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 20
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 21
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 3
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 4
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 5
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 6
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 7
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 8
+Mosasaurus hoffmannii|Truncus|Costa dorsalis dextra 9
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 1
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 10
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 11
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 12
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 13
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 14
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 15
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 16
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 17
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 18
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 19
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 2
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 20
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 21
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 3
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 4
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 5
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 6
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 7
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 8
+Mosasaurus hoffmannii|Truncus|Costa dorsalis sinistra 9
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 1
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 10
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 2
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 3
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 4
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 5
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 6
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 7
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 8
+Mosasaurus hoffmannii|Truncus|Costa sternalis dextra 9
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 1
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 10
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 2
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 3
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 4
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 5
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 6
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 7
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 8
+Mosasaurus hoffmannii|Truncus|Costa sternalis sinistra 9
+Mosasaurus hoffmannii|Truncus|Elementum sternale medianum
+Mosasaurus hoffmannii|Truncus|Sternum
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 1
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 10
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 11
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 12
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 13
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 14
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 15
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 16
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 17
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 18
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 19
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 2
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 20
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 21
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 3
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 4
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 5
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 6
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 7
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 8
+Mosasaurus hoffmannii|Truncus|Vertebra dorsalis 9
 Pachycephalosaurus|Cauda|Arcus haemalis 1
 Pachycephalosaurus|Cauda|Arcus haemalis 10
 Pachycephalosaurus|Cauda|Arcus haemalis 11
@@ -901,6 +1626,346 @@ Parasaurolophus walkeri|Truncus|Vertebra dorsalis 6
 Parasaurolophus walkeri|Truncus|Vertebra dorsalis 7
 Parasaurolophus walkeri|Truncus|Vertebra dorsalis 8
 Parasaurolophus walkeri|Truncus|Vertebra dorsalis 9
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 1
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 10
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 11
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 12
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 13
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 14
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 15
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 16
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 17
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 18
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 19
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 2
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 20
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 21
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 3
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 4
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 5
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 6
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 7
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 8
+Plesiosaurus dolichodeirus|Cauda|Vertebra caudalis 9
+Plesiosaurus dolichodeirus|Cauda|Vertebrae caudales terminales
+Plesiosaurus dolichodeirus|Cervix|Atlas
+Plesiosaurus dolichodeirus|Cervix|Axis
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 10
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 11
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 12
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 13
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 14
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 15
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 16
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 17
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 18
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 19
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 20
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 21
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 22
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 23
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 24
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 25
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 26
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 27
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 28
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 29
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 3
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 4
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 5
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 6
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 7
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 8
+Plesiosaurus dolichodeirus|Cervix|Vertebra cervicalis 9
+Plesiosaurus dolichodeirus|Cranium|Cranium
+Plesiosaurus dolichodeirus|Cranium|Mandibula
+Plesiosaurus dolichodeirus|Membrum anterius|Coracoideum dextrum
+Plesiosaurus dolichodeirus|Membrum anterius|Coracoideum sinistrum
+Plesiosaurus dolichodeirus|Membrum anterius|Humerus dexter
+Plesiosaurus dolichodeirus|Membrum anterius|Humerus sinister
+Plesiosaurus dolichodeirus|Membrum anterius|Interclavicula
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 1
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 2
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 3
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 4
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale dextrum - Digitus 5
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 1
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 2
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 3
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 4
+Plesiosaurus dolichodeirus|Membrum anterius|Metacarpale sinistrum - Digitus 5
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 1
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 2
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 3
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 4
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 5
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 6
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 7
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 8
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale dextrum 9
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 1
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 2
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 3
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 4
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 5
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 6
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 7
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 8
+Plesiosaurus dolichodeirus|Membrum anterius|Os carpale sinistrum 9
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 1 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 1 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 1 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 4
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 2 - 5
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 4
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 5
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 6
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 3 - 7
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 4
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 5
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 6
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 4 - 7
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 4
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 5
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 6
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 7
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus dextra - Digitus 5 - 8
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 1 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 4
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 2 - 5
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 4
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 5
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 6
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 3 - 7
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 4
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 5
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 6
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 4 - 7
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 1
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 2
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 3
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 4
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 5
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 6
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 7
+Plesiosaurus dolichodeirus|Membrum anterius|Phalanx manus sinistra - Digitus 5 - 8
+Plesiosaurus dolichodeirus|Membrum anterius|Radius dexter
+Plesiosaurus dolichodeirus|Membrum anterius|Radius sinister
+Plesiosaurus dolichodeirus|Membrum anterius|Scapula dextra
+Plesiosaurus dolichodeirus|Membrum anterius|Scapula sinistra
+Plesiosaurus dolichodeirus|Membrum anterius|Ulna dextra
+Plesiosaurus dolichodeirus|Membrum anterius|Ulna sinistra
+Plesiosaurus dolichodeirus|Membrum posterius|Femur dextrum
+Plesiosaurus dolichodeirus|Membrum posterius|Femur sinistrum
+Plesiosaurus dolichodeirus|Membrum posterius|Fibula dextra
+Plesiosaurus dolichodeirus|Membrum posterius|Fibula sinistra
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 1
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 2
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 3
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 4
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale dextrum - Digitus 5
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 1
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 2
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 3
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 4
+Plesiosaurus dolichodeirus|Membrum posterius|Metatarsale sinistrum - Digitus 5
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 1
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 2
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 3
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 4
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 5
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 6
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 7
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale dextrum 8
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 1
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 2
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 3
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 4
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 5
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 6
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 7
+Plesiosaurus dolichodeirus|Membrum posterius|Os tarsale sinistrum 8
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 1 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 3
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 4
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 5
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 2 - 6
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 3
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 4
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 5
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 3 - 6
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 3
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 4
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 5
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 4 - 6
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 3
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 4
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 5
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis dextra - Digitus 5 - 6
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 1 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 3
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 4
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 5
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 2 - 6
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 3
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 4
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 5
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 3 - 6
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 3
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 4
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 5
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 4 - 6
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 1
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 2
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 3
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 4
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 5
+Plesiosaurus dolichodeirus|Membrum posterius|Phalanx pedis sinistra - Digitus 5 - 6
+Plesiosaurus dolichodeirus|Membrum posterius|Tibia dextra
+Plesiosaurus dolichodeirus|Membrum posterius|Tibia sinistra
+Plesiosaurus dolichodeirus|Pelvis|Costa sacralis dextra 1
+Plesiosaurus dolichodeirus|Pelvis|Costa sacralis dextra 2
+Plesiosaurus dolichodeirus|Pelvis|Costa sacralis dextra 3
+Plesiosaurus dolichodeirus|Pelvis|Costa sacralis sinistra 1
+Plesiosaurus dolichodeirus|Pelvis|Costa sacralis sinistra 2
+Plesiosaurus dolichodeirus|Pelvis|Costa sacralis sinistra 3
+Plesiosaurus dolichodeirus|Pelvis|Ilium dextrum
+Plesiosaurus dolichodeirus|Pelvis|Ilium sinistrum
+Plesiosaurus dolichodeirus|Pelvis|Ischium dextrum
+Plesiosaurus dolichodeirus|Pelvis|Ischium sinistrum
+Plesiosaurus dolichodeirus|Pelvis|Os pubis dextrum
+Plesiosaurus dolichodeirus|Pelvis|Os pubis sinistrum
+Plesiosaurus dolichodeirus|Pelvis|Vertebra sacralis 1
+Plesiosaurus dolichodeirus|Pelvis|Vertebra sacralis 2
+Plesiosaurus dolichodeirus|Pelvis|Vertebra sacralis 3
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 1
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 10
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 11
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 12
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 13
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 14
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 15
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 16
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 17
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 18
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 19
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 2
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 20
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 21
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 22
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 23
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 24
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 25
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 26
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 27
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 3
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 4
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 5
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 6
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 7
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 8
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis dextra 9
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 1
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 10
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 11
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 12
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 13
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 14
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 15
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 16
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 17
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 18
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 19
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 2
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 20
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 21
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 22
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 23
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 24
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 25
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 26
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 27
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 3
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 4
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 5
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 6
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 7
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 8
+Plesiosaurus dolichodeirus|Truncus|Costa dorsalis sinistra 9
+Plesiosaurus dolichodeirus|Truncus|Elementum sternale medianum
+Plesiosaurus dolichodeirus|Truncus|Gastralium 1
+Plesiosaurus dolichodeirus|Truncus|Gastralium 2
+Plesiosaurus dolichodeirus|Truncus|Gastralium 3
+Plesiosaurus dolichodeirus|Truncus|Gastralium 4
+Plesiosaurus dolichodeirus|Truncus|Gastralium 5
+Plesiosaurus dolichodeirus|Truncus|Gastralium 6
+Plesiosaurus dolichodeirus|Truncus|Vertebra cervicodorsalis 1
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 1
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 10
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 11
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 12
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 13
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 14
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 15
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 16
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 17
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 18
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 19
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 2
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 20
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 21
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 22
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 23
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 24
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 25
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 26
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 27
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 3
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 4
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 5
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 6
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 7
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 8
+Plesiosaurus dolichodeirus|Truncus|Vertebra dorsalis 9
 Pteranodon longiceps|Cauda|Vertebrae caudales
 Pteranodon longiceps|Cervix|Vertebra cervicalis 1
 Pteranodon longiceps|Cervix|Vertebra cervicalis 2
